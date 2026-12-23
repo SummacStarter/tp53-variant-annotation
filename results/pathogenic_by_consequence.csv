@@ -1,0 +1,1174 @@
+VariationID,Name,Type,ClinicalSignificance,ReviewStatus,NumberSubmitters,consequence
+12347,NM_000546.6(TP53):c.742C>T (p.Arg248Trp),single nucleotide variant,Pathogenic,reviewed by expert panel,41,missense
+12348,NM_000546.6(TP53):c.772G>A (p.Glu258Lys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+12349,NM_000546.6(TP53):c.733G>T (p.Gly245Cys),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+12352,NM_000546.6(TP53):c.747G>T (p.Arg249Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",14,missense
+12353,NM_000546.6(TP53):c.469G>T (p.Val157Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,missense
+12354,NM_000546.6(TP53):c.725G>A (p.Cys242Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",13,missense
+12355,NM_000546.6(TP53):c.734G>A (p.Gly245Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",13,missense
+12356,NM_000546.6(TP53):c.743G>A (p.Arg248Gln),single nucleotide variant,Pathogenic,reviewed by expert panel,51,missense
+12357,NM_000546.6(TP53):c.398T>C (p.Met133Thr),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,start-loss
+12358,NM_000546.6(TP53):c.814G>T (p.Val272Leu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+12359,NM_000546.6(TP53):c.722C>T (p.Ser241Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",13,missense
+12361,NM_000546.6(TP53):c.628_629del (p.Asn210fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+12363,NM_000546.6(TP53):c.358A>T (p.Lys120Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+12364,NM_000546.6(TP53):c.844C>T (p.Arg282Trp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",41,missense
+12365,NM_000546.6(TP53):c.733G>A (p.Gly245Ser),single nucleotide variant,Pathogenic,reviewed by expert panel,38,missense
+12366,NM_000546.6(TP53):c.818G>A (p.Arg273His),single nucleotide variant,Pathogenic,reviewed by expert panel,46,missense
+12368,NM_000546.6(TP53):c.839G>C (p.Arg280Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+12369,NM_000546.6(TP53):c.451C>A (p.Pro151Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+12370,NM_000546.6(TP53):c.451C>T (p.Pro151Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",13,missense
+12374,NM_000546.6(TP53):c.524G>A (p.Arg175His),single nucleotide variant,Pathogenic,reviewed by expert panel,40,missense
+12375,NM_000546.6(TP53):c.1031T>C (p.Leu344Pro),single nucleotide variant,Likely pathogenic,reviewed by expert panel,8,missense
+12376,NM_000546.6(TP53):c.412G>C (p.Ala138Pro),single nucleotide variant,Likely pathogenic,reviewed by expert panel,5,missense
+12377,NM_000546.6(TP53):c.532del (p.His178fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",10,frameshift
+12379,NM_000546.6(TP53):c.1010G>A (p.Arg337His),single nucleotide variant,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance","criteria provided, multiple submitters, no conflicts",33,missense
+12380,NM_000546.6(TP53):c.475_481dup (p.Ala161fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+12383,NM_000546.6(TP53):c.659A>C (p.Tyr220Ser),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+12384,NM_000546.6(TP53):c.854A>T (p.Glu285Val),single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,missense
+43587,NM_000546.6(TP53):c.1040C>A (p.Ala347Asp),single nucleotide variant,Pathogenic,reviewed by expert panel,8,missense
+43589,NM_000546.6(TP53):c.586C>T (p.Arg196Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",26,nonsense (stop-gain)
+43590,NM_000546.6(TP53):c.637C>T (p.Arg213Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",19,nonsense (stop-gain)
+43593,NM_000546.6(TP53):c.77_80delinsAAGAACGT (p.Leu26fs),Indel,Pathogenic,"criteria provided, single submitter",2,frameshift
+43594,NM_000546.6(TP53):c.817C>T (p.Arg273Cys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",30,missense
+43595,NM_000546.6(TP53):c.920-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",13,splice-site / splice-region
+80709,NM_000546.6(TP53):c.672G>A (p.Glu224=),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,synonymous
+93323,NM_000546.6(TP53):c.892G>T (p.Glu298Ter),single nucleotide variant,Pathogenic,reviewed by expert panel,10,nonsense (stop-gain)
+100815,NM_000546.6(TP53):c.736A>G (p.Met246Val),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,missense
+100816,NM_000546.6(TP53):c.887A>G (p.His296Arg),single nucleotide variant,Likely pathogenic,no assertion criteria provided,1,missense
+127807,NM_000546.6(TP53):c.328del (p.Arg110fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+127809,NM_000546.6(TP53):c.365_366del (p.Val122fs),Microsatellite,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,frameshift
+127814,NM_000546.6(TP53):c.488A>G (p.Tyr163Cys),single nucleotide variant,Pathogenic,reviewed by expert panel,8,missense
+127815,NM_000546.6(TP53):c.535C>T (p.His179Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+127817,NM_000546.6(TP53):c.580C>T (p.Leu194Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+127819,NM_000546.6(TP53):c.659A>G (p.Tyr220Cys),single nucleotide variant,Pathogenic,reviewed by expert panel,32,missense
+127820,NM_000546.6(TP53):c.701A>G (p.Tyr234Cys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,missense
+133282,NM_000546.6(TP53):c.448_459del (p.Thr150_Pro153del),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,in-frame deletion
+135359,NM_000546.6(TP53):c.638G>A (p.Arg213Gln),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",29,missense
+140801,NM_000546.6(TP53):c.422G>A (p.Cys141Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+140821,NM_000546.6(TP53):c.844C>G (p.Arg282Gly),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+141114,NM_000546.6(TP53):c.314G>A (p.Gly105Asp),single nucleotide variant,Likely pathogenic,reviewed by expert panel,9,missense
+141141,NM_000546.6(TP53):c.842A>G (p.Asp281Gly),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+141193,NM_000546.6(TP53):c.838_848delinsCA (p.Arg280_Arg283delinsHis),Indel,Likely pathogenic,"criteria provided, single submitter",1,in-frame delins
+141224,NM_000546.6(TP53):c.695T>C (p.Ile232Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+141302,NM_000546.6(TP53):c.337T>G (p.Phe113Val),single nucleotide variant,Likely pathogenic,reviewed by expert panel,5,missense
+141332,NM_000546.6(TP53):c.1101-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+141377,NM_000546.6(TP53):c.920-1G>A,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+141756,NM_000546.6(TP53):c.808_817del (p.Phe270fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+141764,NM_000546.6(TP53):c.799C>T (p.Arg267Trp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",25,missense
+141963,NM_000546.6(TP53):c.473G>A (p.Arg158His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",36,missense
+142144,NM_000546.6(TP53):c.916C>T (p.Arg306Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",23,nonsense (stop-gain)
+142161,NM_000546.6(TP53):c.994-1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,splice-site / splice-region
+142320,NM_000546.6(TP53):c.542G>A (p.Arg181His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",29,missense
+142337,NM_000546.6(TP53):c.447_459del (p.Thr150fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+142480,NM_000546.6(TP53):c.328_339del (p.Arg110_Phe113del),Deletion,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,in-frame deletion
+142536,NM_000546.6(TP53):c.1009C>T (p.Arg337Cys),single nucleotide variant,Pathogenic,reviewed by expert panel,14,missense
+142624,NM_000546.6(TP53):c.541C>T (p.Arg181Cys),single nucleotide variant,Likely pathogenic,reviewed by expert panel,13,missense
+142643,NM_000546.6(TP53):c.155_157dup (p.Trp53Ter),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+142657,NM_000546.6(TP53):c.427G>A (p.Val143Met),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,missense
+142697,NM_000546.6(TP53):c.137delinsGT (p.Ser46fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+142714,NM_000546.6(TP53):c.711G>A (p.Met237Ile),single nucleotide variant,Pathogenic,reviewed by expert panel,16,missense
+142766,NM_000546.6(TP53):c.455C>T (p.Pro152Leu),single nucleotide variant,Pathogenic,reviewed by expert panel,23,missense
+142828,NM_000546.6(TP53):c.1010G>T (p.Arg337Leu),single nucleotide variant,Likely pathogenic,reviewed by expert panel,7,missense
+156515,NM_000546.6(TP53):c.267del (p.Ser90fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+161516,NM_000546.6(TP53):c.797G>A (p.Gly266Glu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,missense
+161515,NM_000546.6(TP53):c.714T>G (p.Cys238Trp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+161518,NM_000546.6(TP53):c.481G>A (p.Ala161Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+177791,NM_000546.6(TP53):c.722C>G (p.Ser241Cys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,missense
+177879,NM_000546.6(TP53):c.1010G>C (p.Arg337Pro),single nucleotide variant,Likely pathogenic,reviewed by expert panel,6,missense
+177825,NM_000546.6(TP53):c.375G>A (p.Thr125=),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",26,synonymous
+182956,NM_000546.6(TP53):c.1125del (p.Gln375fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+182970,NM_000546.6(TP53):c.1024C>T (p.Arg342Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",28,nonsense (stop-gain)
+182968,NM_000546.6(TP53):c.842A>T (p.Asp281Val),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+182937,NM_000546.6(TP53):c.751A>C (p.Ile251Leu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+182935,NM_000546.6(TP53):c.713G>A (p.Cys238Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",14,missense
+182955,NM_000546.6(TP53):c.685_692del (p.Cys229fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+182965,NM_000546.6(TP53):c.646G>A (p.Val216Met),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15,missense
+182963,NM_000546.6(TP53):c.524G>T (p.Arg175Leu),single nucleotide variant,Likely pathogenic,reviewed by expert panel,6,missense
+182930,NM_000546.6(TP53):c.493C>T (p.Gln165Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",12,nonsense (stop-gain)
+182958,NM_000546.6(TP53):c.455dup (p.Pro153fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",9,frameshift
+182928,NM_000546.6(TP53):c.380C>T (p.Ser127Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+182954,NM_000546.6(TP53):c.294_297del (p.Ser99fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+182957,NM_000546.6(TP53):c.216dup (p.Val73fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",12,frameshift
+185285,NM_000546.6(TP53):c.906del (p.Ser303fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+183752,NM_000546.6(TP53):c.856G>A (p.Glu286Lys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+185319,NM_000546.6(TP53):c.827C>G (p.Ala276Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+185814,NM_000546.6(TP53):c.814G>A (p.Val272Met),single nucleotide variant,Pathogenic,reviewed by expert panel,13,missense
+184882,NM_000546.6(TP53):c.740A>T (p.Asn247Ile),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+185612,NM_000546.6(TP53):c.651_666del (p.Val218fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+185498,NM_000546.6(TP53):c.615T>A (p.Tyr205Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+184979,NM_000546.6(TP53):c.578A>G (p.His193Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+186451,NM_000546.6(TP53):c.527G>A (p.Cys176Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+185860,NM_000546.6(TP53):c.511_515dup (p.Val173fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+184863,NM_000546.6(TP53):c.413C>T (p.Ala138Val),single nucleotide variant,Likely pathogenic,reviewed by expert panel,8,missense
+187254,NM_000546.6(TP53):c.394_409del (p.Lys132fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+186236,NM_000546.6(TP53):c.376-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,splice-site / splice-region
+188060,NM_000546.6(TP53):c.589G>A (p.Val197Met),single nucleotide variant,Likely pathogenic,reviewed by expert panel,10,missense
+215996,NM_000546.6(TP53):c.1025G>C (p.Arg342Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,12,missense
+216079,NM_000546.6(TP53):c.973G>T (p.Gly325Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+215997,NM_000546.6(TP53):c.824G>A (p.Cys275Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15,missense
+216469,NM_000546.6(TP53):c.706T>C (p.Tyr236His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+216078,NM_000546.6(TP53):c.672+1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,splice-site / splice-region
+216077,NM_000546.6(TP53):c.584T>C (p.Ile195Thr),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",17,missense
+216465,NM_000546.6(TP53):c.374C>A (p.Thr125Lys),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+218342,NM_000546.6(TP53):c.636del (p.Arg213fs),Deletion,Pathogenic,reviewed by expert panel,7,frameshift
+219759,NM_000546.6(TP53):c.700T>G (p.Tyr234Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+219532,NM_000546.6(TP53):c.380C>G (p.Ser127Cys),single nucleotide variant,Likely pathogenic,reviewed by expert panel,2,missense
+224551,NM_000546.6(TP53):c.202G>T (p.Glu68Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+233951,NM_000546.6(TP53):c.517G>A (p.Val173Met),single nucleotide variant,Pathogenic,reviewed by expert panel,13,missense
+232659,NM_000546.6(TP53):c.994-1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+231815,NM_000546.6(TP53):c.976G>T (p.Glu326Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,nonsense (stop-gain)
+233908,NM_000546.6(TP53):c.902del (p.Pro301fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+232497,NM_000546.6(TP53):c.833C>T (p.Pro278Leu),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+231060,NM_000546.6(TP53):c.818G>C (p.Arg273Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+231294,NM_000546.6(TP53):c.782+2T>G,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+231331,NM_000546.6(TP53):c.766_770delinsCAGGTCAGGACATCCA (p.Thr256fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+230253,NM_000546.6(TP53):c.743G>T (p.Arg248Leu),single nucleotide variant,Pathogenic,reviewed by expert panel,7,missense
+231606,NM_000546.6(TP53):c.716_736del (p.Asn239_Gly245del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+229689,NM_000546.6(TP53):c.657_665del (p.Tyr220_Pro222del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+231214,NM_000546.6(TP53):c.638G>C (p.Arg213Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+231165,NM_000546.6(TP53):c.587G>C (p.Arg196Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+230256,NM_000546.6(TP53):c.577C>T (p.His193Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+231540,NM_000546.6(TP53):c.454_466del (p.Pro152fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,frameshift
+230477,NM_000546.6(TP53):c.401T>G (p.Phe134Cys),single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+233627,NM_000546.6(TP53):c.329G>C (p.Arg110Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,9,missense
+233650,NM_000546.6(TP53):c.273G>A (p.Trp91Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",10,nonsense (stop-gain)
+230285,NM_000546.6(TP53):c.158G>A (p.Trp53Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,nonsense (stop-gain)
+230550,NM_000546.6(TP53):c.52del (p.Thr18fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,frameshift
+237937,NC_000017.11:g.(?_7668402)_(7687550_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+237938,NM_000546.6(TP53):c.1009C>G (p.Arg337Gly),single nucleotide variant,Likely pathogenic,reviewed by expert panel,3,missense
+237954,NM_000546.6(TP53):c.743G>C (p.Arg248Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+237953,NM_000546.6(TP53):c.673-1G>T,single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+237951,NM_000546.6(TP53):c.662del (p.Glu221fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+237948,NM_000546.6(TP53):c.375G>T (p.Thr125=),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,synonymous
+246069,NM_000546.6(TP53):c.981T>G (p.Tyr327Ter),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+245777,NM_000546.6(TP53):c.794T>C (p.Leu265Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+245698,NM_000546.6(TP53):c.785del (p.Gly262fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+245711,NM_000546.6(TP53):c.538G>A (p.Glu180Lys),single nucleotide variant,Likely pathogenic,reviewed by expert panel,9,missense
+246416,NM_000546.6(TP53):c.490A>G (p.Lys164Glu),single nucleotide variant,Pathogenic,reviewed by expert panel,5,missense
+246118,NM_000546.6(TP53):c.473G>C (p.Arg158Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,9,missense
+246337,NM_000546.6(TP53):c.97-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+254052,NC_000017.11:g.(?_7687377)_(7687550_?)del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+265333,NM_000546.6(TP53):c.376T>G (p.Tyr126Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+265351,NM_000546.6(TP53):c.322_339del (p.Gly108_Phe113del),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,in-frame deletion
+267321,NM_000546.6(TP53):c.796_808del (p.Gly266fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+280704,NM_000546.6(TP53):c.257_279del (p.Ala86fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+279962,NM_000546.6(TP53):c.983dup (p.Thr329fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+372785,NM_000546.6(TP53):c.731G>A (p.Gly244Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+372539,NM_000546.6(TP53):c.626_627del (p.Arg209fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,frameshift
+376015,NM_000546.6(TP53):c.746G>C (p.Arg249Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376017,NM_000546.6(TP53):c.518T>C (p.Val173Ala),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376559,NM_000546.6(TP53):c.404G>T (p.Cys135Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376560,NM_000546.6(TP53):c.403T>C (p.Cys135Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376563,NM_000546.6(TP53):c.403T>G (p.Cys135Gly),single nucleotide variant,Pathogenic,reviewed by expert panel,4,missense
+376564,NM_000546.6(TP53):c.423C>G (p.Cys141Trp),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376569,NM_000546.6(TP53):c.527G>T (p.Cys176Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376574,NM_000546.6(TP53):c.713G>T (p.Cys238Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376575,NM_000546.6(TP53):c.713G>C (p.Cys238Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376576,NM_000546.6(TP53):c.712T>C (p.Cys238Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376577,NM_000546.6(TP53):c.712T>G (p.Cys238Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376580,NM_000546.6(TP53):c.726C>G (p.Cys242Trp),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+376582,NM_000546.6(TP53):c.824G>T (p.Cys275Phe),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376585,NM_000546.6(TP53):c.841G>T (p.Asp281Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376586,NM_000546.6(TP53):c.841G>A (p.Asp281Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376587,NM_000546.6(TP53):c.843C>G (p.Asp281Glu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376588,NM_000546.6(TP53):c.841G>C (p.Asp281His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376589,NM_000546.6(TP53):c.842A>C (p.Asp281Ala),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376592,NM_000546.6(TP53):c.857A>T (p.Glu286Val),single nucleotide variant,Pathogenic,reviewed by expert panel,3,missense
+376593,NM_000546.6(TP53):c.857A>C (p.Glu286Ala),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+4880485,NM_000546.6(TP53):c.810T>G (p.Phe270Leu),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,missense
+376598,NM_000546.6(TP53):c.808T>G (p.Phe270Val),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,missense
+376600,NM_000546.6(TP53):c.730G>A (p.Gly244Ser),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",11,missense
+376601,NM_000546.6(TP53):c.731G>T (p.Gly244Val),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376603,NM_000546.6(TP53):c.734G>T (p.Gly245Val),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376605,NM_000546.6(TP53):c.796G>C (p.Gly266Arg),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376606,NM_000546.6(TP53):c.536A>G (p.His179Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+376607,NM_000546.6(TP53):c.537T>G (p.His179Gln),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376610,NM_000546.6(TP53):c.535C>G (p.His179Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376612,NM_000546.6(TP53):c.578A>C (p.His193Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,4,missense
+3460301,NM_000546.6(TP53):c.577C>A (p.His193Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+376615,NM_000546.6(TP53):c.641A>G (p.His214Arg),single nucleotide variant,Pathogenic,reviewed by expert panel,14,missense
+376616,NM_000546.6(TP53):c.641A>T (p.His214Leu),single nucleotide variant,Likely pathogenic,reviewed by expert panel,4,missense
+376624,NM_000546.6(TP53):c.396G>C (p.Lys132Asn),single nucleotide variant,Pathogenic,reviewed by expert panel,10,missense
+376625,NM_000546.6(TP53):c.395A>G (p.Lys132Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,missense
+376630,NM_000546.6(TP53):c.332T>C (p.Leu111Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,6,missense
+376631,NM_000546.6(TP53):c.332T>G (p.Leu111Arg),single nucleotide variant,Pathogenic,reviewed by expert panel,2,missense
+376632,NM_000546.6(TP53):c.332T>A (p.Leu111Gln),single nucleotide variant,Pathogenic,reviewed by expert panel,5,missense
+376633,NM_000546.6(TP53):c.581T>G (p.Leu194Arg),single nucleotide variant,Pathogenic,reviewed by expert panel,8,missense
+376634,NM_000546.6(TP53):c.581T>A (p.Leu194His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376636,NM_000546.6(TP53):c.710T>A (p.Met237Lys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376637,NM_000546.6(TP53):c.716A>G (p.Asn239Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376640,NM_000546.6(TP53):c.452C>G (p.Pro151Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376641,NM_000546.6(TP53):c.451C>G (p.Pro151Ala),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376642,NM_000546.6(TP53):c.832C>T (p.Pro278Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,missense
+376643,NM_000546.6(TP53):c.832C>A (p.Pro278Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376646,NM_000546.6(TP53):c.833C>A (p.Pro278His),single nucleotide variant,Pathogenic,reviewed by expert panel,7,missense
+376649,NM_000546.6(TP53):c.523C>G (p.Arg175Gly),single nucleotide variant,Pathogenic,reviewed by expert panel,10,missense
+376652,NM_000546.6(TP53):c.742C>G (p.Arg248Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376655,NM_000546.6(TP53):c.818G>T (p.Arg273Leu),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+376656,NM_000546.6(TP53):c.817C>A (p.Arg273Ser),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376659,NM_000546.6(TP53):c.845G>C (p.Arg282Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+376663,NM_000546.6(TP53):c.722C>A (p.Ser241Tyr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+376665,NM_000546.6(TP53):c.721T>G (p.Ser241Ala),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+376667,NM_000546.6(TP53):c.374C>G (p.Thr125Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,missense
+376668,NM_000546.6(TP53):c.517G>T (p.Val173Leu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+376680,NM_000546.6(TP53):c.487T>C (p.Tyr163His),single nucleotide variant,Pathogenic,reviewed by expert panel,5,missense
+376681,NM_000546.6(TP53):c.614A>G (p.Tyr205Cys),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+376685,NM_000546.6(TP53):c.613T>C (p.Tyr205His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376686,NM_000546.6(TP53):c.613T>G (p.Tyr205Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+376687,NM_000546.6(TP53):c.658T>C (p.Tyr220His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+376691,NM_000546.6(TP53):c.700T>C (p.Tyr234His),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+376692,NM_000546.6(TP53):c.700T>A (p.Tyr234Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+376693,NM_000546.6(TP53):c.707A>G (p.Tyr236Cys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+379801,NM_000546.6(TP53):c.993+1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+379336,NM_000546.6(TP53):c.673-1G>A,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+379471,NM_000546.6(TP53):c.880G>T (p.Glu294Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+417387,NC_000017.11:g.(?_7668402)_(7669690_?)del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+406610,NM_000546.6(TP53):c.920-1G>C,single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+406579,NM_000546.6(TP53):c.574C>T (p.Gln192Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,nonsense (stop-gain)
+406603,NM_000546.6(TP53):c.783-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,splice-site / splice-region
+406578,NM_000546.6(TP53):c.537T>A (p.His179Gln),single nucleotide variant,Pathogenic,reviewed by expert panel,7,missense
+406564,NM_000546.6(TP53):c.464C>A (p.Thr155Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+406569,NM_000546.6(TP53):c.283_375+21del,Deletion,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,splice-site / splice-region
+406597,NM_000546.6(TP53):c.329G>T (p.Arg110Leu),single nucleotide variant,Pathogenic,reviewed by expert panel,13,missense
+406580,NM_000546.6(TP53):c.716del (p.Asn239fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+406611,NM_000546.6(TP53):c.560-4_560-2del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+406599,NM_000546.6(TP53):c.321C>A (p.Tyr107Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+406574,NM_000546.6(TP53):c.313G>C (p.Gly105Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+406568,NM_000546.6(TP53):c.843C>A (p.Asp281Glu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+406602,NM_000546.6(TP53):c.448_460del (p.Thr150fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+406573,NM_000546.6(TP53):c.790del (p.Leu264fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+420133,NM_000546.6(TP53):c.853G>A (p.Glu285Lys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+419454,NM_000546.6(TP53):c.836G>A (p.Gly279Glu),single nucleotide variant,Pathogenic,reviewed by expert panel,11,missense
+420134,NM_000546.6(TP53):c.761TCA[1] (p.Ile255del),Microsatellite,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,in-frame deletion
+420136,NM_000546.6(TP53):c.749C>T (p.Pro250Leu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+418517,NM_000546.6(TP53):c.569C>T (p.Pro190Leu),single nucleotide variant,Pathogenic,reviewed by expert panel,8,missense
+419519,NM_000546.6(TP53):c.445del (p.Ser149fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+421902,NM_000546.6(TP53):c.327_328del (p.Phe109fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+422961,NM_000546.6(TP53):c.273_279del (p.Trp91fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+418516,NM_000546.6(TP53):c.254del (p.Pro85fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+420659,NM_000546.6(TP53):c.159G>A (p.Trp53Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,nonsense (stop-gain)
+428888,NM_000546.6(TP53):c.1179dup (p.Ter394LeuextTer?),Duplication,Likely pathogenic,reviewed by expert panel,3,stop-loss / extension
+428864,NM_000546.6(TP53):c.1049_1050del (p.Leu350fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+428885,NM_000546.6(TP53):c.1024del (p.Arg342fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,frameshift
+428861,NM_000546.6(TP53):c.1018del (p.Met340fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+428906,NM_000546.6(TP53):c.1010_1011del (p.Arg337fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+428876,NM_000546.6(TP53):c.1000G>T (p.Gly334Trp),single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+428898,NM_000546.6(TP53):c.993+1del,Deletion,Likely pathogenic,reviewed by expert panel,4,splice-site / splice-region
+428868,NM_000546.6(TP53):c.993G>A (p.Gln331=),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,synonymous
+428877,NM_000546.6(TP53):c.919+2T>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+428905,NM_000546.6(TP53):c.919+1G>C,single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+428891,NM_000546.6(TP53):c.844del (p.Arg282fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+428867,NM_000546.6(TP53):c.800G>C (p.Arg267Pro),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+428904,NM_000546.5(TP53):c.766_770delACACTins16 (p.?),Indel,Pathogenic,"criteria provided, single submitter",1,unknown — p.?
+428865,NM_000546.6(TP53):c.730_744del (p.Gly244_Arg248del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+428895,NM_000546.6(TP53):c.643A>C (p.Ser215Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+428894,NM_000546.6(TP53):c.635_636del (p.Phe212fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+428870,NM_000546.6(TP53):c.599del (p.Asn200fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+428900,NM_000546.6(TP53):c.592del (p.Glu198fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+428908,NM_000546.6(TP53):c.559+1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,splice-site / splice-region
+428883,NM_000546.6(TP53):c.515T>G (p.Val172Gly),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+428890,NM_000546.6(TP53):c.438G>A (p.Trp146Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,nonsense (stop-gain)
+428901,NM_000546.6(TP53):c.403_405delinsGG (p.Cys135fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+428902,NM_000546.6(TP53):c.392A>T (p.Asn131Ile),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+428873,NM_000546.6(TP53):c.389T>C (p.Leu130Pro),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+428860,NM_000546.6(TP53):c.323_329dup (p.Leu111fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+428896,NM_000546.6(TP53):c.324_328delinsAAAA (p.Phe109fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+428903,NM_000546.6(TP53):c.326delinsCCCAA (p.Phe109fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+428858,NM_000546.6(TP53):c.227_279del (p.Ala76fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+428869,NM_000546.6(TP53):c.248_249del (p.Ala83fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+428897,NM_000546.6(TP53):c.216del (p.Val73fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+428874,NM_000546.6(TP53):c.214_215insG (p.Pro72fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+428907,NM_000546.6(TP53):c.97dup (p.Ser33fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+428881,NM_000546.6(TP53):c.86_96+4del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+428875,NM_000546.6(TP53):c.96+2dup,Duplication,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+428859,NM_000546.6(TP53):c.96+1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+428882,NM_000546.6(TP53):c.75-2A>G,single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+428880,NM_000546.6(TP53):c.58del (p.Ser20fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+429707,NM_000546.6(TP53):c.716_717insT (p.Ser240fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+429829,NM_000546.6(TP53):c.90_91insA (p.Val31fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+430592,NM_000546.6(TP53):c.416_420dup (p.Cys141fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+430665,NM_000546.6(TP53):c.334_364dup (p.Val122fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+437018,NC_000017.11:g.7668204dup,Duplication,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+437017,NM_000546.6(TP53):c.741_742delinsTT (p.Arg248Trp),Indel,Likely pathogenic,"criteria provided, single submitter",1,missense
+438708,NM_000546.6(TP53):c.1015G>T (p.Glu339Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",7,nonsense (stop-gain)
+439316,NM_000546.6(TP53):c.375+2T>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+450344,NM_000546.6(TP53):c.949C>T (p.Gln317Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,nonsense (stop-gain)
+451799,NM_000546.6(TP53):c.596G>T (p.Gly199Val),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",3,missense
+449749,NM_000546.6(TP53):c.128T>A (p.Leu43Ter),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+458511,NC_000017.11:g.(?_7669603)_(7670721_?)del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+458579,NM_000546.6(TP53):c.990_993del (p.Gln331fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+458573,NM_000546.6(TP53):c.870dup (p.Lys291fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+458565,NM_000546.6(TP53):c.783-1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,splice-site / splice-region
+458560,NM_000546.6(TP53):c.731G>C (p.Gly244Ala),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+458558,NM_000546.6(TP53):c.715_724del (p.Asn239fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+458551,NM_000546.6(TP53):c.569CTC[1] (p.Pro191del),Microsatellite,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,in-frame deletion
+458545,NM_000546.6(TP53):c.476C>T (p.Ala159Val),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+458519,NM_000546.6(TP53):c.112del (p.Gln38fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+458569,NM_000546.6(TP53):c.848_857del (p.Arg283fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+458555,NM_000546.6(TP53):c.673-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,splice-site / splice-region
+458547,NM_000546.6(TP53):c.530C>G (p.Pro177Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+458537,NM_000546.6(TP53):c.372C>A (p.Cys124Ter),single nucleotide variant,Pathogenic,reviewed by expert panel,3,nonsense (stop-gain)
+458525,NM_000546.6(TP53):c.156dup (p.Trp53fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+458514,NM_000546.6(TP53):c.1060C>T (p.Gln354Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+458566,NM_000546.6(TP53):c.796G>A (p.Gly266Arg),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,missense
+458540,NM_000546.6(TP53):c.376-2A>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+481127,NM_000546.6(TP53):c.861_862dup (p.Asn288fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+486555,NM_000546.6(TP53):c.848G>C (p.Arg283Pro),single nucleotide variant,Pathogenic,reviewed by expert panel,6,missense
+480764,NM_000546.6(TP53):c.737T>A (p.Met246Lys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+480754,NM_000546.6(TP53):c.713_714del (p.Met237_Cys238insTer),Microsatellite,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+486553,NM_000546.6(TP53):c.655_670del (p.Pro219fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+485041,NM_000546.6(TP53):c.863_864insGGCACAGAGGAAGAGAA (p.Asn288fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+480748,NM_000546.6(TP53):c.714del (p.Met237_Cys238insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+482212,NM_000546.6(TP53):c.96+1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+480747,NM_000546.6(TP53):c.950del (p.Gln317fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+482207,NM_000546.6(TP53):c.838_846del (p.Asp281_Arg283del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+485036,NM_000546.6(TP53):c.754del (p.Leu252fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+480961,NM_000546.6(TP53):c.738G>A (p.Met246Ile),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+486556,NM_000546.6(TP53):c.428T>G (p.Val143Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+481003,NM_000546.6(TP53):c.376-1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,splice-site / splice-region
+482210,NM_000546.6(TP53):c.375+2T>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,splice-site / splice-region
+480746,NM_000546.6(TP53):c.375G>C (p.Thr125=),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",9,synonymous
+482225,NM_000546.6(TP53):c.310_329del (p.Gln104fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+480742,NM_000546.6(TP53):c.121_124dup (p.Asp42delinsGlyTer),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+487000,NM_000546.6(TP53):c.994-2A>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+480765,NM_000546.6(TP53):c.920-1G>T,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+485037,NM_000546.6(TP53):c.842_843insG (p.Asp281fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+486557,NM_000546.6(TP53):c.772G>T (p.Glu258Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,nonsense (stop-gain)
+482223,NM_000546.6(TP53):c.532C>G (p.His178Asp),single nucleotide variant,Pathogenic,reviewed by expert panel,5,missense
+480750,NM_000546.6(TP53):c.509_512del (p.Thr170fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+481015,NM_000546.6(TP53):c.375+5G>A,single nucleotide variant,Likely pathogenic,reviewed by expert panel,9,splice-site / splice-region
+487431,NM_000546.6(TP53):c.38dup (p.Leu14fs),Duplication,Pathogenic,"criteria provided, single submitter",2,frameshift
+492623,NM_000546.6(TP53):c.795_796delinsCT (p.Gly266Ter),Indel,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+492744,NM_000546.6(TP53):c.970del (p.Asp324fs),Deletion,Likely pathogenic,no assertion criteria provided,1,frameshift
+492745,NM_000546.6(TP53):c.896_909del (p.Leu299fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+492746,NM_000546.6(TP53):c.831T>A (p.Cys277Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+492747,NM_000546.6(TP53):c.643_644dup (p.Ser215fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+492748,NM_000546.6(TP53):c.560-1G>C,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+492750,NM_000546.6(TP53):c.469_476del (p.Val157fs),Deletion,Likely pathogenic,no assertion criteria provided,1,frameshift
+492751,NM_000546.6(TP53):c.400_401insG (p.Phe134fs),Insertion,Likely pathogenic,no assertion criteria provided,1,frameshift
+492752,NM_000546.6(TP53):c.318C>G (p.Ser106Arg),single nucleotide variant,Pathogenic,reviewed by expert panel,4,missense
+492753,NM_000546.6(TP53):c.116_117del (p.Ala39fs),Deletion,Likely pathogenic,no assertion criteria provided,1,frameshift
+495326,NM_000546.6(TP53):c.919+1G>T,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",4,splice-site / splice-region
+496048,NM_000546.6(TP53):c.782+1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+517509,NM_000546.6(TP53):c.672+2T>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+528289,NC_000017.10:g.(?_7578171)_(7579918_?)dup,Duplication,Likely pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+528283,NC_000017.11:g.(?_7669603)_(7676600_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+528272,NM_000546.6(TP53):c.522_559+5del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+528250,NM_000546.6(TP53):c.499C>T (p.Gln167Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,nonsense (stop-gain)
+528248,NM_000546.6(TP53):c.473G>T (p.Arg158Leu),single nucleotide variant,Pathogenic,reviewed by expert panel,11,missense
+528256,NM_000546.6(TP53):c.375+2T>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+528244,NM_000546.6(TP53):c.295del (p.Ser99fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+528265,NM_000546.6(TP53):c.155_156del (p.Gln52fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+528267,NM_000546.6(TP53):c.844_847delinsAG (p.Arg283fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+528242,NM_000546.6(TP53):c.45del (p.Gln16fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+528247,NM_000546.6(TP53):c.463_468del (p.Thr155_Arg156del),Deletion,Pathogenic,"criteria provided, single submitter",2,in-frame deletion
+528243,NM_000546.6(TP53):c.86del (p.Asn29fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+528261,NM_000546.6(TP53):c.993+1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,splice-site / splice-region
+528253,NM_000546.6(TP53):c.917_919+10del,Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,splice-site / splice-region
+528263,NM_000546.6(TP53):c.375+1dup,Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+545786,NM_000546.6(TP53):c.514_517dup (p.Val173fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+545871,NM_000546.6(TP53):c.340_346dup (p.Ser116fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+545773,NM_000546.6(TP53):c.247_256del (p.Ala83fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+549855,NM_000546.6(TP53):c.1077del (p.Ser362fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+549856,NM_000546.6(TP53):c.1083del (p.Ser362fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+560921,NM_000546.6(TP53):c.594_611del (p.Gly199_Glu204del),Deletion,Likely pathogenic,no assertion criteria provided,1,in-frame deletion
+583792,NC_000017.11:g.(?_7669599)_(7676604_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+575419,NM_000546.6(TP53):c.820_821del (p.Val274fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+580994,NM_000546.6(TP53):c.517_535dup (p.His179fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+575702,NM_000546.6(TP53):c.534C>A (p.His178Gln),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+579855,NM_000546.6(TP53):c.782+2_782+6del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+574669,NM_000546.6(TP53):c.702_714del (p.His233_Tyr234insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+566517,NM_000546.6(TP53):c.501del (p.Gln167fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+579699,NM_000546.6(TP53):c.492_493delinsCT (p.Lys164_Gln165delinsAsnTer),Indel,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+568781,NM_000546.6(TP53):c.151G>T (p.Glu51Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+570307,NM_000546.6(TP53):c.917_919+6del,Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,splice-site / splice-region
+570804,NM_000546.6(TP53):c.841_842del (p.Asp281fs),Microsatellite,Pathogenic,"criteria provided, single submitter",2,frameshift
+566924,NM_000546.6(TP53):c.310C>T (p.Gln104Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,nonsense (stop-gain)
+574668,NM_000546.6(TP53):c.140del (p.Pro47fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+576681,NM_000546.6(TP53):c.1043_1051delinsG (p.Leu348_Lys351delinsTer),Indel,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+577286,NM_000546.6(TP53):c.949del (p.Gln317fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+574679,NM_000546.6(TP53):c.814G>C (p.Val272Leu),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+568285,NM_000546.6(TP53):c.473_474delinsTT (p.Arg158Leu),Indel,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+578988,NM_000546.6(TP53):c.378C>G (p.Tyr126Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,nonsense (stop-gain)
+584921,NM_000546.6(TP53):c.718A>G (p.Ser240Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+592196,NM_000546.6(TP53):c.314del (p.Gly105fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+617472,NM_000546.6(TP53):c.184G>T (p.Glu62Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+619734,NM_000546.6(TP53):c.489C>G (p.Tyr163Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+628459,NM_000546.6(TP53):c.968_986del (p.Leu323fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+630788,NM_000546.6(TP53):c.912dup (p.Lys305Ter),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+628117,NM_000546.6(TP53):c.839del (p.Arg280fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+630765,NM_000546.6(TP53):c.672+1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",12,splice-site / splice-region
+633020,NM_000546.6(TP53):c.557_559+2delinsGGGG,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+633019,NM_000546.6(TP53):c.559+2del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+633606,NM_000546.6(TP53):c.919+1G>A,single nucleotide variant,Pathogenic,reviewed by expert panel,12,splice-site / splice-region
+633608,NM_000546.6(TP53):c.919+2T>A,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,splice-site / splice-region
+634695,NM_000546.6(TP53):c.1045G>T (p.Glu349Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+634693,NM_000546.6(TP53):c.1036del (p.Glu346fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634697,NM_000546.6(TP53):c.1036G>T (p.Glu346Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,nonsense (stop-gain)
+634751,NM_000546.6(TP53):c.1027_1034del (p.Arg342_Glu343insTer),Deletion,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634676,NM_000546.6(TP53):c.1014_1015insT (p.Glu339Ter),Insertion,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634781,NM_000546.6(TP53):c.996_997del (p.Ile332fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634783,NM_000546.6(TP53):c.980_981del (p.Tyr327fs),Microsatellite,Pathogenic,no assertion criteria provided,2,frameshift
+634767,NM_000546.6(TP53):c.937_946del (p.Ser313fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634787,NM_000546.6(TP53):c.933del (p.Asn311fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634782,NM_000546.6(TP53):c.908_909insGGGG (p.Ser303fs),Insertion,Pathogenic,no assertion criteria provided,1,frameshift
+634763,NM_000546.6(TP53):c.888_892del (p.His296fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634667,NM_000546.6(TP53):c.845_889del (p.Arg282_His296del),Deletion,Likely pathogenic,no assertion criteria provided,1,in-frame deletion
+634755,NM_000546.6(TP53):c.856G>T (p.Glu286Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,nonsense (stop-gain)
+634747,NM_000546.6(TP53):c.840A>C (p.Arg280Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+634682,NM_000546.6(TP53):c.817C>G (p.Arg273Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",11,missense
+634749,NM_000546.6(TP53):c.810del (p.Phe270fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634778,NM_000546.6(TP53):c.808T>C (p.Phe270Leu),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+634776,NM_000546.6(TP53):c.797del (p.Gly266fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+634788,NM_000546.6(TP53):c.759del (p.Ile254fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634710,NM_000546.6(TP53):c.750del (p.Ile251fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+634673,NM_000546.6(TP53):c.712_738del (p.Cys238_Met246del),Deletion,Likely pathogenic,no assertion criteria provided,2,in-frame deletion
+634772,NM_000546.6(TP53):c.714dup (p.Asn239Ter),Duplication,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+634770,NM_000546.6(TP53):c.711G>T (p.Met237Ile),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,missense
+634756,NM_000546.6(TP53):c.695T>G (p.Ile232Ser),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,missense
+634696,NM_000546.6(TP53):c.681dup (p.Asp228Ter),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+634685,NM_000546.6(TP53):c.680del (p.Ser227fs),Deletion,Pathogenic/Likely pathogenic,no assertion criteria provided,2,frameshift
+634679,NM_000546.6(TP53):c.675del (p.Gly226fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634705,NM_000546.6(TP53):c.665del (p.Pro222fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+634754,NM_000546.6(TP53):c.661G>T (p.Glu221Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+634774,NM_000546.6(TP53):c.660T>A (p.Tyr220Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+634761,NM_000546.6(TP53):c.646GTG[2] (p.Val218del),Microsatellite,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,in-frame deletion
+634681,NM_000546.6(TP53):c.647_651dup (p.Val218fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+634694,NM_000546.6(TP53):c.643dup (p.Ser215fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+634764,NM_000546.6(TP53):c.609_610delinsCT (p.Glu204Ter),Indel,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634672,NM_000546.6(TP53):c.595G>T (p.Gly199Ter),single nucleotide variant,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634704,NM_000546.6(TP53):c.592G>T (p.Glu198Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",4,nonsense (stop-gain)
+634675,NM_000546.6(TP53):c.582del (p.Ile195fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634765,NM_000546.6(TP53):c.551del (p.Asp184fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634701,NM_000546.6(TP53):c.548C>G (p.Ser183Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+634677,NM_000546.6(TP53):c.533_540del (p.His178fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634687,NM_000546.6(TP53):c.538G>T (p.Glu180Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,nonsense (stop-gain)
+634759,NM_000546.6(TP53):c.526_528delinsCGG (p.Cys176Arg),Indel,Likely pathogenic,no assertion criteria provided,1,missense
+634771,NM_000546.6(TP53):c.511G>T (p.Glu171Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+634699,NM_000546.6(TP53):c.497C>G (p.Ser166Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+634760,NM_000546.6(TP53):c.471_474del (p.Arg158fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634768,NM_000546.6(TP53):c.467G>C (p.Arg156Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+634662,NM_000546.6(TP53):c.458_466del (p.Pro153_Thr155del),Deletion,Likely pathogenic,"criteria provided, single submitter",2,in-frame deletion
+634666,NM_000546.6(TP53):c.460_463del (p.Gly154fs),Deletion,Pathogenic,no assertion criteria provided,2,frameshift
+634660,NM_000546.6(TP53):c.443_460dup (p.Asp148_Pro153dup),Duplication,Likely pathogenic,no assertion criteria provided,1,in-frame duplication
+634779,NM_000546.6(TP53):c.455del (p.Pro152fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+634789,NM_000546.6(TP53):c.450_452delinsT (p.Pro152fs),Indel,Pathogenic,no assertion criteria provided,1,frameshift
+634706,NM_000546.6(TP53):c.445dup (p.Ser149fs),Duplication,Pathogenic,"criteria provided, single submitter",2,frameshift
+634668,NM_000546.6(TP53):c.439del (p.Val147fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+634785,NM_000546.6(TP53):c.437G>A (p.Trp146Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,nonsense (stop-gain)
+634688,NM_000546.6(TP53):c.430C>T (p.Gln144Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+634669,NM_000546.6(TP53):c.415A>T (p.Lys139Ter),single nucleotide variant,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634773,NM_000546.6(TP53):c.396G>T (p.Lys132Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,missense
+634700,NM_000546.6(TP53):c.376del (p.Tyr126fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634664,NM_000546.6(TP53):c.371dup (p.Cys124fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+634671,NM_000546.6(TP53):c.361_371del (p.Ser121fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634753,NM_000546.6(TP53):c.341T>A (p.Leu114Ter),single nucleotide variant,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634690,NM_000546.6(TP53):c.338T>G (p.Phe113Cys),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+634784,NM_000546.6(TP53):c.326T>G (p.Phe109Cys),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,missense
+634663,NM_000546.6(TP53):c.310del (p.Gln104fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634707,NM_000546.6(TP53):c.298C>T (p.Gln100Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,nonsense (stop-gain)
+634674,NM_000546.6(TP53):c.298del (p.Gln100fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+634703,NM_000546.6(TP53):c.284_288del (p.Ser95fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634689,NM_000546.6(TP53):c.278del (p.Leu93fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634692,NM_000546.6(TP53):c.277del (p.Leu93fs),Deletion,Pathogenic,no assertion criteria provided,2,frameshift
+634750,NM_000546.6(TP53):c.260_270del (p.Pro87fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634762,NM_000546.6(TP53):c.267dup (p.Ser90fs),Duplication,Pathogenic,"criteria provided, single submitter",2,frameshift
+634758,NM_000546.6(TP53):c.246_253del (p.Ala83fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634686,NM_000546.6(TP53):c.247del (p.Ala83fs),Deletion,Likely pathogenic,"criteria provided, single submitter",2,frameshift
+634748,NM_000546.6(TP53):c.224dup (p.Ala76fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+634670,NM_000546.6(TP53):c.193A>T (p.Arg65Ter),single nucleotide variant,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634691,NM_000546.6(TP53):c.176del (p.Gly59fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+634678,NM_000546.6(TP53):c.155_158dup (p.Trp53Ter),Duplication,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+634665,NM_000546.6(TP53):c.153dup (p.Gln52fs),Duplication,Pathogenic,no assertion criteria provided,1,frameshift
+634780,NM_000546.6(TP53):c.994-22_1003del,Deletion,Likely pathogenic,no assertion criteria provided,1,splice-site / splice-region
+634766,NM_000546.6(TP53):c.993+1G>T,single nucleotide variant,Pathogenic,"criteria provided, single submitter",5,splice-site / splice-region
+634661,NM_000546.6(TP53):c.783-1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+634709,NM_000546.6(TP53):c.727_782+21dup,Duplication,Likely pathogenic,no assertion criteria provided,1,splice-site / splice-region
+634684,NM_000546.6(TP53):c.782+1G>A,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+634752,NM_000546.6(TP53):c.672+1del,Deletion,Pathogenic,no assertion criteria provided,1,splice-site / splice-region
+634769,NM_000546.6(TP53):c.560-1G>A,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,splice-site / splice-region
+634702,NM_000546.6(TP53):c.375+1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",10,splice-site / splice-region
+634786,NM_000546.6(TP53):c.97-2del,Deletion,Pathogenic,"criteria provided, single submitter",4,splice-site / splice-region
+635384,NM_000546.6(TP53):c.993+2T>G,single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+635385,NM_000546.6(TP53):c.783-2A>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+635386,NM_000546.6(TP53):c.783-2A>C,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+635388,NM_000546.6(TP53):c.673-2A>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+635389,NM_000546.6(TP53):c.672+2T>G,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,splice-site / splice-region
+635391,NM_000546.6(TP53):c.559+2T>A,single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,splice-site / splice-region
+635393,NM_000546.6(TP53):c.375+1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+663914,NM_000546.6(TP53):c.945del (p.Gln317fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+650927,NM_000546.6(TP53):c.901_902dup (p.Gly302fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+650094,NM_000546.6(TP53):c.848_867dup (p.Arg290fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+656861,NM_000546.6(TP53):c.812_815dup (p.Arg273fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+640648,NM_000546.6(TP53):c.801dup (p.Asn268fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+643332,NM_000546.6(TP53):c.788del (p.Asn263fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+663253,NM_000546.6(TP53):c.766dup (p.Thr256fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+651271,NM_000546.6(TP53):c.730_738del (p.Gly244_Met246del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+644381,NM_000546.6(TP53):c.716_721del (p.Asn239_Ser241delinsThr),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+663828,NM_000546.6(TP53):c.711del (p.Met237fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+639824,NM_000546.6(TP53):c.551_554del (p.Asp184fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+640351,NM_000546.6(TP53):c.509_510dup (p.Glu171fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+659670,NM_000546.6(TP53):c.383del (p.Pro128fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+656751,NM_000546.6(TP53):c.380C>A (p.Ser127Tyr),single nucleotide variant,Pathogenic,reviewed by expert panel,5,missense
+661054,NM_000546.6(TP53):c.342dup (p.His115fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+641505,NM_000546.6(TP53):c.329_330delinsCC (p.Arg110Pro),Indel,Pathogenic,"criteria provided, single submitter",1,missense
+646068,NM_000546.6(TP53):c.250del (p.Ala84fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+650963,NM_000546.6(TP53):c.196dup (p.Met66fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+649065,NC_000017.11:g.(?_7669599)_(8382320_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+660287,NM_000546.6(TP53):c.917_919+15del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+638853,NM_000546.6(TP53):c.97-1G>A,single nucleotide variant,Pathogenic,reviewed by expert panel,7,splice-site / splice-region
+664392,NM_000546.6(TP53):c.375+1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+656497,NM_000546.6(TP53):c.97-1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+659585,NC_000017.11:g.(?_7669599)_(7688293_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+652964,NC_000017.11:g.(?_7687606)_(7688293_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+649747,NM_000546.6(TP53):c.559+1G>T,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",7,splice-site / splice-region
+638852,NM_000546.6(TP53):c.97-11C>G,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+801291,NM_000546.6(TP53):c.271dup (p.Trp91fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+803307,NM_000546.6(TP53):c.713dup (p.Cys238fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+804214,NM_000546.6(TP53):c.428T>C (p.Val143Ala),single nucleotide variant,Pathogenic,reviewed by expert panel,4,missense
+811280,NM_000546.6(TP53):c.416del (p.Lys139fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+817074,NM_000546.6(TP53):c.331_365dup (p.Thr123fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+818260,NM_000546.6(TP53):c.1019_1028del (p.Met340fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+823466,NM_000546.6(TP53):c.976_977dup (p.Tyr327fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+823302,NM_000546.6(TP53):c.951_954del (p.Pro318fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+823003,NM_000546.6(TP53):c.909_916dup (p.Arg306fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+823045,NM_000546.6(TP53):c.913A>T (p.Lys305Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+827132,NM_000546.6(TP53):c.757A>G (p.Thr253Ala),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+826394,NM_000546.6(TP53):c.642_643del (p.His214fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+825904,NM_000546.6(TP53):c.569del (p.Pro190fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+825864,NM_000546.6(TP53):c.563del (p.Leu188fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+825729,NM_000546.6(TP53):c.542G>C (p.Arg181Pro),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,missense
+825196,NM_000546.6(TP53):c.481_497dup (p.Gln167fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+825238,NM_000546.6(TP53):c.486_489delinsTGTAGACTGCTTGT (p.Tyr163fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+824998,NM_000546.6(TP53):c.455C>G (p.Pro152Arg),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+824960,NM_000546.6(TP53):c.451_452delinsTT (p.Pro151Phe),Indel,Likely pathogenic,"criteria provided, single submitter",1,missense
+824362,NM_000546.6(TP53):c.390_426del (p.Asn131fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+824462,NM_000546.6(TP53):c.398dup (p.Met133fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+824351,NM_000546.6(TP53):c.389T>A (p.Leu130His),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+824232,NM_000546.6(TP53):c.379T>A (p.Ser127Thr),single nucleotide variant,Likely pathogenic,reviewed by expert panel,6,missense
+823953,NM_000546.6(TP53):c.357del (p.Lys120fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+823709,NM_000546.6(TP53):c.338T>C (p.Phe113Ser),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+823452,NM_000546.6(TP53):c.328C>G (p.Arg110Gly),single nucleotide variant,Likely pathogenic,reviewed by expert panel,2,missense
+823309,NM_000546.6(TP53):c.325_328del (p.Phe109fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+822878,NM_000546.6(TP53):c.309C>G (p.Tyr103Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+821781,NM_000546.6(TP53):c.277_278del (p.Leu93fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+825842,NM_000546.6(TP53):c.559+2_559+3delinsGT,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+842397,NM_000546.6(TP53):c.961A>T (p.Lys321Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+853645,NM_000546.6(TP53):c.870_873del (p.Lys292fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+849951,NM_000546.6(TP53):c.853_856del (p.Glu285fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+856060,NM_000546.6(TP53):c.810dup (p.Glu271Ter),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+843641,NM_000546.6(TP53):c.754_762del (p.Leu252_Ile254del),Deletion,Pathogenic,reviewed by expert panel,6,in-frame deletion
+856299,NM_000546.6(TP53):c.761T>A (p.Ile254Asn),single nucleotide variant,Pathogenic,reviewed by expert panel,4,missense
+861760,NM_000546.6(TP53):c.734_735delinsAT (p.Gly245Asp),Indel,Pathogenic,"criteria provided, single submitter",1,missense
+850008,NM_000546.6(TP53):c.695T>A (p.Ile232Asn),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+863486,NM_000546.6(TP53):c.686_687del (p.Cys229fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+864318,NM_000546.6(TP53):c.644del (p.Ser215fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+839056,NM_000546.6(TP53):c.615T>G (p.Tyr205Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+848780,NM_000546.6(TP53):c.561_564dup (p.Ala189fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+858631,NM_000546.6(TP53):c.472_477del (p.Arg158_Ala159del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+856171,NM_000546.6(TP53):c.472C>G (p.Arg158Gly),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+844977,NM_000546.6(TP53):c.422dup (p.Cys141fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+851884,NM_000546.6(TP53):c.373_374insACTGTGACTTGCA (p.Thr125fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+839197,NM_000546.6(TP53):c.327_328dup (p.Arg110fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+850480,NM_000546.6(TP53):c.131_153dup (p.Gln52fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+841830,NM_000546.6(TP53):c.891_915dup (p.Ala307_Leu308insAlaProArgGluHisTer),Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,nonsense (stop-gain)
+853317,NM_000546.6(TP53):c.560-19_560-9del,Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",5,splice-site / splice-region
+860797,NM_000546.6(TP53):c.96+1G>A,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+871292,NM_000546.6(TP53):c.927del (p.Asn310fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+915695,NM_000546.6(TP53):c.470T>G (p.Val157Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+922893,NM_000546.6(TP53):c.991C>T (p.Gln331Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",8,nonsense (stop-gain)
+924862,NM_000546.6(TP53):c.602del (p.Leu201fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+920389,NM_000546.6(TP53):c.343del (p.His115fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+919200,NM_000546.6(TP53):c.142_152dup (p.Gln52fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+952204,NM_000546.6(TP53):c.988del (p.Leu330fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+952244,NM_000546.6(TP53):c.626dup (p.Asn210fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+948754,NM_000546.6(TP53):c.569_586del (p.Pro190_Ile195del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+947223,NM_000546.6(TP53):c.534C>G (p.His178Gln),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+945818,NM_000546.6(TP53):c.320_327del (p.Tyr107fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+947100,NM_000546.6(TP53):c.241dup (p.Thr81fs),Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+934647,NM_000546.6(TP53):c.807del (p.Phe270fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+937331,NM_000546.6(TP53):c.708_713del (p.Met237_Cys238del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+935480,NM_000546.6(TP53):c.490A>T (p.Lys164Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+943654,NM_000546.6(TP53):c.409_417del (p.Leu137_Lys139del),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,in-frame deletion
+934410,NM_000546.6(TP53):c.379T>C (p.Ser127Pro),single nucleotide variant,Likely pathogenic,reviewed by expert panel,5,missense
+939637,NM_000546.6(TP53):c.128del (p.Asp42_Leu43insTer),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+944769,NM_000546.6(TP53):c.376-70_394delinsG,Indel,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+948068,NM_000546.6(TP53):c.96+2T>A,single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+954591,NM_000546.6(TP53):c.796G>T (p.Gly266Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+953467,NM_000546.6(TP53):c.794T>A (p.Leu265Gln),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+959232,NM_000546.6(TP53):c.721T>A (p.Ser241Thr),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+958618,NM_000546.6(TP53):c.721del (p.Ser241fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+953178,NM_000546.6(TP53):c.565_566del (p.Ala189fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+953078,NM_000546.6(TP53):c.324_335del (p.Arg110_Phe113del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+960090,NM_000546.6(TP53):c.102dup (p.Pro36fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+971781,NM_000546.6(TP53):c.1021delinsGAA (p.Phe341fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+965088,NM_000546.6(TP53):c.910_911delinsGAGGTAAGCAAGG (p.Thr304fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+964947,NM_000546.6(TP53):c.573del (p.Gln192fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+965258,NM_000546.6(TP53):c.314_324del (p.Gly105fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+961330,NM_000546.6(TP53):c.376-196_566del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+973858,NM_000546.6(TP53):c.482_487del (p.Ala161_Tyr163delinsAsp),Deletion,Likely pathogenic,reviewed by expert panel,4,in-frame delins
+977783,NM_000546.6(TP53):c.610G>T (p.Glu204Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+979079,NM_000546.6(TP53):c.272G>A (p.Trp91Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+982969,NM_000546.6(TP53):c.892del (p.Glu298fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+984965,NM_000546.6(TP53):c.851_855del (p.Thr284fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+984964,NM_000546.6(TP53):c.848_849del (p.Arg283fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+984966,NM_000546.6(TP53):c.628_639del (p.Asn210_Arg213del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+984967,NM_000546.6(TP53):c.431_433del (p.Gln144del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+986730,NM_000546.6(TP53):c.124_132del (p.Asp42_Met44del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+988616,NM_000546.6(TP53):c.840A>T (p.Arg280Ser),single nucleotide variant,Pathogenic,reviewed by expert panel,7,missense
+997929,NM_000546.6(TP53):c.324_331delinsAAA (p.Phe109fs),Indel,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+998176,NM_000546.6(TP53):c.97-6_129del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1009024,NM_000546.6(TP53):c.313_360dup (p.Gly105_Lys120dup),Duplication,Likely pathogenic,"criteria provided, single submitter",1,in-frame duplication
+1012210,NM_000546.6(TP53):c.825T>A (p.Cys275Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+1019612,NM_000546.6(TP53):c.1009C>A (p.Arg337Ser),single nucleotide variant,Likely pathogenic,reviewed by expert panel,2,missense
+1024056,NM_000546.6(TP53):c.687_695del (p.Thr230_Ile232del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1026335,NM_000546.6(TP53):c.476C>A (p.Ala159Asp),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+1045295,NM_000546.6(TP53):c.653_655del (p.Val218_Pro219delinsAla),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+1050359,NM_000546.6(TP53):c.731del (p.Gly244fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+1052035,NM_000546.6(TP53):c.737_745del (p.Met246_Arg248del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1066207,NM_000546.6(TP53):c.1052del (p.Lys351fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1066930,NM_000546.6(TP53):c.1043del (p.Leu348fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1066203,NM_000546.6(TP53):c.934_992dup (p.Ile332fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1067825,NM_000546.6(TP53):c.509_520del (p.Thr170_Val173del),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,in-frame deletion
+1067910,NM_000546.6(TP53):c.472C>A (p.Arg158Ser),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,missense
+1067373,NM_000546.6(TP53):c.96+1del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1068266,NM_000546.6(TP53):c.75-1G>A,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1072958,NM_000546.6(TP53):c.1014dup (p.Glu339fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1075711,NM_000546.6(TP53):c.958A>T (p.Lys320Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+1068484,NM_000546.6(TP53):c.919+1del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1068830,NM_000546.6(TP53):c.872_890dup (p.His297fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1076516,NM_000546.6(TP53):c.814_826del (p.Val272fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1068801,NM_000546.6(TP53):c.801del (p.Asn268fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1074338,NM_000546.6(TP53):c.723del (p.Cys242fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,frameshift
+1069305,NM_000546.6(TP53):c.702C>G (p.Tyr234Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+1070690,NM_000546.6(TP53):c.690_702del (p.Ile232fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1076652,NM_000546.6(TP53):c.690del (p.Thr231fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1071474,NM_000546.6(TP53):c.662_666del (p.Glu221fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1071812,NM_000546.6(TP53):c.665dup (p.Pro223fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1076187,NM_000546.6(TP53):c.581_585del (p.Leu194fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1076864,NM_000546.6(TP53):c.527_528insT (p.His178fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1073670,NM_000546.6(TP53):c.458_462dup (p.Thr155fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1069225,NM_000546.6(TP53):c.425del (p.Pro142fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1069265,NM_000546.6(TP53):c.403del (p.Cys135fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1075308,NM_000546.6(TP53):c.375+2_375+15del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1073381,NM_000546.6(TP53):c.321C>G (p.Tyr107Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+1069253,NM_000546.6(TP53):c.268_269insGCCCCTCCTGGCCCCTGCCCCTGCCCCT (p.Ser90fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+1071800,NM_000546.6(TP53):c.245del (p.Pro82fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1070469,NM_000546.6(TP53):c.205del (p.Ala69fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1070793,NM_000546.6(TP53):c.119dup (p.Met40fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1072141,NM_000546.6(TP53):c.102del (p.Leu35fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1075116,NM_000546.6(TP53):c.93del (p.Leu32fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1174011,NM_000546.6(TP53):c.-19_*21del (p.Met1fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+1174012,NM_000546.6(TP53):c.811G>T (p.Glu271Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+1191520,NM_000546.6(TP53):c.578_580delinsCAGACCTAAA (p.His193fs),Indel,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1189743,NM_000546.6(TP53):c.560-2A>C,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+1192295,NM_000546.6(TP53):c.993+2T>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+1209572,NM_000546.6(TP53):c.672+2T>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+1210119,NM_000546.6(TP53):c.827_853del (p.Ala276_Thr284del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1210292,NM_000546.6(TP53):c.376-1G>T,single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+1228368,NM_000546.6(TP53):c.673-1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",6,splice-site / splice-region
+1228369,NM_000546.6(TP53):c.994-2A>T,single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+1319403,NM_000546.6(TP53):c.148dup (p.Ile50fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1329425,NM_000546.6(TP53):c.166G>T (p.Glu56Ter),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+1331829,NM_000546.6(TP53):c.891dup (p.Glu298fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1332246,NM_000546.6(TP53):c.294_298del (p.Ser99fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1333732,NM_000546.6(TP53):c.376-11_377del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1341341,NM_000546.6(TP53):c.72dup (p.Leu25fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1421837,NM_000546.6(TP53):c.489C>A (p.Tyr163Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+1394451,NM_000546.6(TP53):c.173del (p.Pro58fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1518844,NM_000546.6(TP53):c.751A>T (p.Ile251Phe),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+1396062,NM_000546.6(TP53):c.224del (p.Pro75fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1425093,NM_000546.6(TP53):c.945dup (p.Pro316fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1414190,NM_000546.6(TP53):c.720_721insGCATCCACTACAACTACATGTGTAACAGT (p.Ser241fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1525255,NM_000546.6(TP53):c.1100+2T>A,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1452298,NM_000546.6(TP53):c.162del (p.Phe54fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1452408,NM_000546.6(TP53):c.868del (p.Arg290fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1372143,NM_000546.6(TP53):c.688_699del (p.Thr230_His233del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1453992,NM_000546.6(TP53):c.831_835del (p.Cys277fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1454088,NM_000546.6(TP53):c.228_244dup (p.Pro82fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1454195,NC_000017.11:g.7674291dup,Duplication,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+1454254,NM_000546.6(TP53):c.645del (p.Ser215fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1361331,NM_000546.6(TP53):c.981T>A (p.Tyr327Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+1391991,NM_000546.6(TP53):c.863del (p.Asn288fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1363662,NM_000546.6(TP53):c.262del (p.Ala88fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1457593,NM_000546.6(TP53):c.791del (p.Leu264fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1448137,NM_000546.6(TP53):c.645_647del (p.Ser215_Val216delinsArg),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+1420489,NM_000546.6(TP53):c.227dup (p.Pro77fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1447671,NM_000546.6(TP53):c.80del (p.Pro27fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",5,frameshift
+1366432,NM_000546.6(TP53):c.388del (p.Leu130fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1477472,NM_000546.6(TP53):c.740_745del (p.Asn247_Arg248del),Deletion,Pathogenic,"criteria provided, single submitter",2,in-frame deletion
+1477530,NM_000546.6(TP53):c.464_478del (p.Thr155_Ala159del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1396578,NM_000546.6(TP53):c.304dup (p.Thr102fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1453085,NM_000546.6(TP53):c.825del (p.Cys275fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1505686,NM_000546.6(TP53):c.1046_1055del (p.Glu349fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1505744,NM_000546.6(TP53):c.1054del (p.Asp352fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1397281,NM_000546.6(TP53):c.479_503del (p.Met160fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1400613,NM_000546.6(TP53):c.768_769del (p.Leu257fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1455049,NM_000546.6(TP53):c.651_658del (p.Val217_Val218insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+1400022,NM_000546.6(TP53):c.254dup (p.Ala86fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1426924,NM_000546.6(TP53):c.109_124del (p.Ser37fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1453627,NM_000546.6(TP53):c.378C>A (p.Tyr126Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+1345664,NM_000546.6(TP53):c.535_549del (p.His179_Ser183del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1456557,NM_000546.6(TP53):c.982_983dup (p.Thr329fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1456701,NM_000546.6(TP53):c.816_831del (p.Arg273fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1456765,NM_000546.6(TP53):c.880dup (p.Glu294fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1467852,NM_000546.6(TP53):c.88_96+1dup,Duplication,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1455400,NM_000546.6(TP53):c.154C>T (p.Gln52Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+1458385,NM_000546.6(TP53):c.72del (p.Lys24fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1378020,NM_000546.6(TP53):c.990del (p.Gln331fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1469551,NM_000546.6(TP53):c.337T>A (p.Phe113Ile),single nucleotide variant,Likely pathogenic,reviewed by expert panel,3,missense
+1389237,NM_000546.6(TP53):c.902dup (p.Gly302fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1457232,NM_000546.6(TP53):c.847dup (p.Arg283fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1459624,NM_000546.6(TP53):c.786del (p.Asn263fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1391019,NM_000546.6(TP53):c.945_946del (p.Gln317fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1458610,NM_000546.6(TP53):c.390del (p.Asn131fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1486334,NM_000546.6(TP53):c.920-4_920del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1408583,NM_000546.6(TP53):c.1146del (p.Lys382fs),Deletion,Likely pathogenic,reviewed by expert panel,3,frameshift
+1460346,NM_000546.6(TP53):c.726C>A (p.Cys242Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+1675655,NM_000546.6(TP53):c.323dup (p.Arg110fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1679017,NM_000546.6(TP53):c.158_163delinsAT (p.Trp53fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+1679814,NM_000546.6(TP53):c.331del (p.Leu111fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+1683513,NM_000546.6(TP53):c.392_398dup (p.Met133fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1686269,NM_000546.6(TP53):c.708C>G (p.Tyr236Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,nonsense (stop-gain)
+1698604,NM_000546.6(TP53):c.1028del (p.Glu343fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1713235,NM_000546.6(TP53):c.715_718dup (p.Ser240fs),Duplication,Pathogenic,no assertion criteria provided,3,frameshift
+1802458,NM_000546.6(TP53):c.406C>T (p.Gln136Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+4886507,NM_000546.6(TP53):c.640del (p.His214fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+1732574,NM_000546.6(TP53):c.354del (p.Ala119fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1738495,NM_000546.6(TP53):c.418_427del (p.Thr140fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1731558,NM_000546.6(TP53):c.345_352delinsAGCC (p.His115fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+1734681,NM_000546.6(TP53):c.376-2_377dup,Duplication,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1739616,NM_000546.6(TP53):c.430del (p.Gln144fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1739617,NM_000546.6(TP53):c.430dup (p.Gln144fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1749472,NM_000546.6(TP53):c.575del (p.Gln192fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1751170,NM_000546.6(TP53):c.602dup (p.Leu201fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1752799,NM_000546.6(TP53):c.631_632del (p.Thr211fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1743576,NM_000546.6(TP53):c.485_488dup (p.Lys164fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+1745525,NM_000546.6(TP53):c.512A>G (p.Glu171Gly),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+1747376,NM_000546.6(TP53):c.541_559+1del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1753870,NM_000546.6(TP53):c.649del (p.Val217fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1754112,NM_000546.6(TP53):c.653T>A (p.Val218Glu),single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+1741437,NM_000546.6(TP53):c.455_456insT (p.Pro153fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1744933,NM_000546.6(TP53):c.503A>T (p.His168Leu),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,missense
+1746607,NM_000546.6(TP53):c.528C>A (p.Cys176Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+1759609,NM_000546.6(TP53):c.757dup (p.Thr253fs),Duplication,Pathogenic,"criteria provided, single submitter",2,frameshift
+1759844,NM_000546.6(TP53):c.761T>C (p.Ile254Thr),single nucleotide variant,Pathogenic,reviewed by expert panel,8,missense
+1761541,NM_000546.6(TP53):c.799C>G (p.Arg267Gly),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+1757395,NM_000546.6(TP53):c.715_722delinsT (p.Asn239fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+1759367,NM_000546.6(TP53):c.752del (p.Ile251fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1760741,NM_000546.6(TP53):c.781_782+8del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1760818,NM_000546.6(TP53):c.783-4_792del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+1765799,NM_000546.6(TP53):c.90del (p.Asn30fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1767527,NM_000546.6(TP53):c.95del (p.Leu32fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1767691,NM_000546.6(TP53):c.965del (p.Pro322fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1757085,NM_000546.6(TP53):c.708del (p.Asn235_Tyr236insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+1757269,NM_000546.6(TP53):c.711G>C (p.Met237Ile),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,missense
+1758655,NM_000546.6(TP53):c.738G>C (p.Met246Ile),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+1765403,NM_000546.6(TP53):c.89del (p.Asn30fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1763362,NM_000546.6(TP53):c.843_862del (p.Asp281fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1765076,NM_000546.6(TP53):c.890del (p.His297fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1766586,NM_000546.6(TP53):c.932dup (p.Asn311fs),Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1768732,NM_000546.6(TP53):c.995T>A (p.Ile332Asn),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+1768734,NM_000546.6(TP53):c.995T>C (p.Ile332Thr),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+1771992,NM_000546.6(TP53):c.140dup (p.Asp48fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+1775238,NM_000546.6(TP53):c.156_158dup (p.Trp53Ter),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+1775035,NM_000546.6(TP53):c.155_164del (p.Gln52fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1776652,NM_000546.6(TP53):c.104del (p.Leu35fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1779859,NM_000546.6(TP53):c.105del (p.Leu35fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1793790,NM_000546.6(TP53):c.261_270del (p.Ala88fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1784383,NM_000546.6(TP53):c.200del (p.Pro67fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1796419,NM_000546.6(TP53):c.281C>A (p.Ser94Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+1799246,NM_000546.6(TP53):c.304del (p.Thr102fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+1798624,NM_000546.6(TP53):c.101_102del (p.Pro34fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+1801546,NM_000546.6(TP53):c.1101-1G>C,single nucleotide variant,Pathogenic,no assertion criteria provided,1,splice-site / splice-region
+1801591,NM_000546.6(TP53):c.308dup (p.Tyr103Ter),Duplication,Pathogenic,no assertion criteria provided,1,nonsense (stop-gain)
+2137903,NM_000546.6(TP53):c.820del (p.Val274fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2137911,NM_000546.6(TP53):c.309C>A (p.Tyr103Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+1879359,NM_000546.6(TP53):c.420_431del (p.Cys141_Gln144del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2000009,NM_000546.6(TP53):c.759_772del (p.Ile254fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2005043,NM_000546.6(TP53):c.668del (p.Pro223fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2001127,NM_000546.6(TP53):c.838_840del (p.Arg280del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+1999199,NM_000546.6(TP53):c.847_851del (p.Thr284fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2017162,NM_000546.6(TP53):c.816_817insGGGGC (p.Arg273fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2011699,NM_000546.6(TP53):c.394A>T (p.Lys132Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+2018214,NM_000546.6(TP53):c.736del (p.Gly245_Met246insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2007803,NM_000546.6(TP53):c.365dup (p.Thr123fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2012758,NM_000546.6(TP53):c.652_663del (p.Val218_Glu221del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2012932,NM_000546.6(TP53):c.466_474del (p.Arg156_Arg158del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2029296,NM_000546.6(TP53):c.920-3_923del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2029367,NM_000546.6(TP53):c.574_575insGG (p.Gln192fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2020648,NM_000546.6(TP53):c.498_499delinsTT (p.Gln167Ter),Indel,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2023589,NM_000546.6(TP53):c.742dup (p.Arg248fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2027148,NM_000546.6(TP53):c.283_376-269del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2026371,NM_000546.6(TP53):c.856del (p.Glu286fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2034362,NM_000546.6(TP53):c.219_237del (p.Ala74fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2033884,NM_000546.6(TP53):c.372del (p.Thr123_Cys124insTer),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+2055102,NM_000546.6(TP53):c.833del (p.Pro278fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2050763,NM_000546.6(TP53):c.919+15_919+17delinsTGGAAACGAATGGAATCATCATCGAATGGAAATGAAAGGAGTCATCATCTAATGGAATTGCATGGAATCATCATAAAATGGAATCGAATGGAATCAACATCAAATGGAATCAAATGGAATCATTGAACGGAATTGAATGGAATCGTCATCGAATGAATTGACTGCAATCATCGAATGGTCTCGAATGGAATCATCTTCAAATGGAATGGAATGGAATCATCGCATAGAATCGAATGGAATTATCATCGAATGGAATCGAATGGAATCAACATCAAACGGAAAAAAACGGAATTATCGAATGGAATCGAAGAGAATCATC,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2081493,NM_000546.6(TP53):c.780_782+3del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2088334,NM_000546.6(TP53):c.336_350del (p.Phe113_Gly117del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2113651,NM_000546.6(TP53):c.997del (p.Arg333fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",6,frameshift
+2109844,NM_000546.6(TP53):c.617del (p.Leu206fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2108650,NM_000546.6(TP53):c.363_374del (p.Val122_Thr125del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2118867,NM_000546.6(TP53):c.426_428delinsCA (p.Val143fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+2127458,NM_000546.6(TP53):c.738_747del (p.Met246fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2128131,NM_000546.6(TP53):c.286del (p.Ser96fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+2133302,NM_000546.6(TP53):c.267_277del (p.Ser90fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2133492,NM_000546.6(TP53):c.868dup (p.Arg290fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2431091,NM_000546.6(TP53):c.1051A>T (p.Lys351Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+2431327,NM_000546.6(TP53):c.782+2T>C,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2446885,NM_000546.6(TP53):c.513G>T (p.Glu171Asp),single nucleotide variant,Pathogenic,no assertion criteria provided,1,missense
+2446886,NM_000546.6(TP53):c.576del (p.Gln192fs),Deletion,Pathogenic,no assertion criteria provided,1,frameshift
+2450737,NM_000546.6(TP53):c.97-4_104del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2450741,NM_000546.6(TP53):c.1005_1010del (p.Glu336_Arg337del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2450742,NM_000546.6(TP53):c.168del (p.Asp57fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2450748,NM_000546.6(TP53):c.1021_1022delinsAG (p.Phe341Ser),Indel,Likely pathogenic,"criteria provided, single submitter",1,missense
+2450749,NM_000546.6(TP53):c.121del (p.Asp41fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2450752,NM_000546.6(TP53):c.279_280dup (p.Ser94fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2450756,NM_000546.6(TP53):c.987_993+2delinsTA,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2461841,NM_000546.6(TP53):c.920-2A>T,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2461858,NM_000546.6(TP53):c.880del (p.Glu294fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2497632,NM_000546.6(TP53):c.782+2T>A,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2498689,NM_000546.6(TP53):c.672+1G>C,single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,splice-site / splice-region
+2502882,NM_000546.6(TP53):c.719G>A (p.Ser240Asn),single nucleotide variant,Pathogenic,no assertion criteria provided,1,missense
+2502898,NM_000546.6(TP53):c.549A>T (p.Ser183=),single nucleotide variant,Pathogenic,no assertion criteria provided,1,synonymous
+2503486,NM_000546.6(TP53):c.839_842dup (p.Asp281fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2505496,NM_000546.6(TP53):c.494A>T (p.Gln165Leu),single nucleotide variant,Pathogenic,no assertion criteria provided,1,missense
+2565398,NM_000546.6(TP53):c.427del (p.Val143fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2572992,NM_000546.6(TP53):c.318dup (p.Tyr107fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+2573230,NM_000546.6(TP53):c.743_744insCCGCCCATGAACCTCCGGCATGAACCG (p.Pro250_Ile251insTerArgPro),Insertion,Pathogenic,"criteria provided, single submitter",1,in-frame insertion
+2574117,NM_000546.6(TP53):c.489_495del (p.Lys164fs),Deletion,Likely pathogenic,no assertion criteria provided,1,frameshift
+2574638,NM_000546.6(TP53):c.376-1G>C,single nucleotide variant,Pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+2575169,NM_000546.6(TP53):c.806G>T (p.Ser269Ile),single nucleotide variant,Likely pathogenic,no assertion criteria provided,1,missense
+2575172,NM_000546.6(TP53):c.801G>C (p.Arg267=),single nucleotide variant,Likely pathogenic,no assertion criteria provided,1,synonymous
+2578514,NM_000546.6(TP53):c.977A>T (p.Glu326Val),single nucleotide variant,Likely pathogenic,no assertion criteria provided,1,missense
+2583811,NM_000546.6(TP53):c.878_912dup (p.Lys305fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2583820,NM_000546.6(TP53):c.261_263delinsTGGCCCCTGCCCCTCCTGGCCCCTGCCCCTG (p.Ala88fs),Indel,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2584754,NM_000546.6(TP53):c.722_724del (p.Ser241del),Deletion,Likely pathogenic,no assertion criteria provided,1,in-frame deletion
+2584755,NM_000546.6(TP53):c.652del (p.Val218fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+2585521,NM_000546.6(TP53):c.459del (p.Gly154fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2585877,NM_000546.6(TP53):c.710_718del (p.Met237_Asn239del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2585879,NM_000546.6(TP53):c.533del (p.His178fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2585880,NM_000546.6(TP53):c.484_487delinsGG (p.Ile162fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+2585884,NM_000546.6(TP53):c.473_477del (p.Arg158fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2592148,NM_000546.6(TP53):c.96+2T>G,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,splice-site / splice-region
+2627017,NM_000546.6(TP53):c.325T>A (p.Phe109Ile),single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+2627952,NM_000546.6(TP53):c.322_327dup (p.Phe109_Arg110insGlyPhe),Duplication,Pathogenic,"criteria provided, single submitter",1,in-frame insertion
+2633257,NM_000546.6(TP53):c.779_782+13del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2633380,NM_000546.6(TP53):c.702C>A (p.Tyr234Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",4,nonsense (stop-gain)
+2679237,NM_000546.6(TP53):c.722_728del (p.Ser241fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2679239,NM_000546.6(TP53):c.245_260del (p.Pro82fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+2679241,NM_000546.6(TP53):c.717del (p.Asn239fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+2671888,NM_000546.6(TP53):c.776A>C (p.Asp259Ala),single nucleotide variant,Pathogenic,no assertion criteria provided,1,missense
+2674004,NM_000546.6(TP53):c.545_546insGTGAG (p.Cys182delinsTrpTer),Insertion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2674426,NM_000546.6(TP53):c.1043_1064delinsGCA (p.Leu348fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+2682095,NM_000546.6(TP53):c.708C>A (p.Tyr236Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2683741,NM_000546.6(TP53):c.1039del (p.Ala347fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+2683899,NM_000546.6(TP53):c.560-15_560-5del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+2687634,NM_000546.6(TP53):c.531CCA[1] (p.His179del),Microsatellite,Pathogenic,"criteria provided, single submitter",3,in-frame deletion
+2687646,NM_000546.6(TP53):c.532dup (p.His178fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+2687675,NM_000546.6(TP53):c.499_500del (p.Gln167fs),Microsatellite,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+2687678,NM_000546.6(TP53):c.516del (p.Val172_Val173insTer),Deletion,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+2687714,NM_000546.6(TP53):c.376-2del,Deletion,Likely pathogenic,"criteria provided, single submitter",2,splice-site / splice-region
+2702402,NM_000546.6(TP53):c.339C>G (p.Phe113Leu),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+2704028,NM_000546.6(TP53):c.279_286del (p.Ser94fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2693090,NM_000546.6(TP53):c.693del (p.Ile232fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2698363,NM_000546.6(TP53):c.960del (p.Lys321fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2700111,NM_000546.6(TP53):c.451_452delinsAG (p.Pro151Ser),Indel,Pathogenic,"criteria provided, single submitter",1,missense
+2693943,NM_000546.6(TP53):c.328_329insA (p.Arg110fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2697350,NM_000546.6(TP53):c.-29+1G>T,single nucleotide variant,Likely pathogenic,reviewed by expert panel,3,splice-site / splice-region
+2705869,NM_000546.6(TP53):c.217_221dup (p.Pro75fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2728320,NM_000546.6(TP53):c.1024_1025del (p.Glu343fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2723090,NM_000546.6(TP53):c.635_642del (p.Thr211_Phe212insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2736412,NM_000546.6(TP53):c.837del (p.Arg280fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2736417,NM_000546.6(TP53):c.706_708del (p.Tyr236del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2736428,NM_000546.6(TP53):c.323del (p.Gly108fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2747064,NM_000546.6(TP53):c.529_543del (p.Pro177_Arg181del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2753213,NM_000546.6(TP53):c.1007_1008dup (p.Arg337fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2758378,NM_000546.6(TP53):c.1031T>G (p.Leu344Arg),single nucleotide variant,Likely pathogenic,reviewed by expert panel,4,missense
+2758091,NM_000546.6(TP53):c.920del (p.Ala307fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2758105,NM_000546.6(TP53):c.759_767del (p.Ile254_Thr256del),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,in-frame deletion
+2752474,NM_000546.6(TP53):c.475_476del (p.Ala159fs),Microsatellite,Pathogenic,"criteria provided, single submitter",2,frameshift
+2753670,NM_000546.6(TP53):c.595_598del (p.Gly199fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+2755244,NM_000546.6(TP53):c.907_910dup (p.Thr304fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2757170,NM_000546.6(TP53):c.706_707dup (p.Met237fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2757236,NM_000546.6(TP53):c.829T>G (p.Cys277Gly),single nucleotide variant,Likely pathogenic,reviewed by expert panel,3,missense
+2770881,NM_000546.6(TP53):c.286_287insA (p.Ser96fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2770131,NM_000546.6(TP53):c.567_577del (p.Pro190fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2772863,NM_000546.6(TP53):c.225del (p.Ala76fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2766336,NM_000546.6(TP53):c.853G>T (p.Glu285Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+2780372,NM_000546.6(TP53):c.871_883dup (p.Pro295fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2808558,NM_000546.6(TP53):c.886_887insGGCCCGTCTCCGTCTCCCGTCTCCCTCTCCCTCTCCCGTCTCCCTCTCCCTCTCCCGGCTCCCTCTCGCTCTCCCGTCGGCCTCNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAGAAAGGGGAGCCTC (p.His296fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2809736,NM_000546.6(TP53):c.719_734del (p.Ser240fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2809259,NM_000546.6(TP53):c.786_796del (p.Asn263fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2810891,NM_000546.6(TP53):c.279del (p.Ser94fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2817584,NM_000546.6(TP53):c.761_762delinsAT (p.Ile254Asn),Indel,Pathogenic,"criteria provided, single submitter",1,missense
+2818666,NM_000546.6(TP53):c.581_584del (p.Leu194fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2820577,NM_000546.6(TP53):c.781del (p.Ser261fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2821588,NM_000546.6(TP53):c.718_719insTGTT (p.Ser240fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2831221,NM_000546.6(TP53):c.713_727del (p.Cys238_Met243delinsLeu),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+2830689,NM_000546.6(TP53):c.540del (p.Glu180fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2831831,NM_000546.6(TP53):c.728_739del (p.Met243_Met246del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+2831998,NM_000546.6(TP53):c.323_329del (p.Gly108fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+2831384,NM_000546.6(TP53):c.849_877dup (p.Gly293fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+2843482,NM_000546.6(TP53):c.119del (p.Met40fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2845517,NM_000546.6(TP53):c.562del (p.Leu188fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2848501,NM_000546.6(TP53):c.331_332del (p.Leu111fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2859626,NM_000546.6(TP53):c.905_917dup (p.Arg306_Ala307insGluHisTer),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+2859226,NM_000546.6(TP53):c.1022del (p.Phe341fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+2858717,NM_000546.6(TP53):c.608_609del (p.Val203fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+3076058,NM_000546.6(TP53):c.784_785insAAGCC (p.Gly262fs),Insertion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3147994,NM_000546.6(TP53):c.812A>T (p.Glu271Val),single nucleotide variant,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+3148003,NM_000546.6(TP53):c.456dup (p.Pro153fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148015,NM_000546.6(TP53):c.982_985dup (p.Thr329fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148032,NM_000546.6(TP53):c.556del (p.Asp186fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148086,NM_000546.6(TP53):c.461dup (p.Thr155fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148121,NM_000546.6(TP53):c.112C>T (p.Gln38Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,nonsense (stop-gain)
+3148127,NM_000546.6(TP53):c.850_860del (p.Thr284fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148142,NM_000546.6(TP53):c.539_545del (p.Glu180fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148158,NM_000546.6(TP53):c.560-2A>G,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",3,splice-site / splice-region
+3148164,NM_000546.6(TP53):c.863dup (p.Asn288fs),Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3148166,NM_000546.6(TP53):c.782+1G>C,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148180,NM_000546.6(TP53):c.681del (p.Asp228fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148198,NM_000546.6(TP53):c.560-22_560del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148215,NM_000546.6(TP53):c.630_634del (p.Thr211fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148229,NM_000546.6(TP53):c.97-2A>C,single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148233,NM_000546.6(TP53):c.387_393del (p.Leu130fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148243,NM_000546.6(TP53):c.483_484insG (p.Ile162fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148249,NM_000546.6(TP53):c.560-1G>T,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148254,NM_000546.6(TP53):c.770_772del (p.Leu257_Glu258delinsGln),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame delins
+3148259,NM_000546.6(TP53):c.897_898insA (p.Pro300fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148262,NM_000546.6(TP53):c.642del (p.His214fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148268,NM_000546.6(TP53):c.637_660del (p.Arg213_Tyr220del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148269,NM_000546.6(TP53):c.380_381delinsT (p.Ser127fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148284,NM_000546.6(TP53):c.792_794del (p.Leu265del),Deletion,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",4,in-frame deletion
+3148285,NM_000546.6(TP53):c.565del (p.Ala189fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+3148300,NM_000546.6(TP53):c.920-3_920-1delinsACTGCCTCTTTCCACTTGCACCTTTC,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148316,NM_000546.6(TP53):c.382_383del (p.Pro128fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148327,NM_000546.6(TP53):c.617T>A (p.Leu206Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3148330,NM_000546.6(TP53):c.376-1_381delinsT,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148344,NM_000546.6(TP53):c.470_475del (p.Val157_Arg158del),Deletion,Likely pathogenic,"criteria provided, single submitter",2,in-frame deletion
+3148349,NM_000546.6(TP53):c.659_660del (p.Pro219_Tyr220insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3148371,NM_000546.6(TP53):c.422_433del (p.Cys141_Gln144del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148374,NM_000546.6(TP53):c.905_908dup (p.Ser303fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148379,NM_000546.6(TP53):c.783_794delinsG (p.Ser261fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148381,NM_000546.6(TP53):c.635_645del (p.Phe212fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148383,NM_000546.6(TP53):c.470_471delinsGT (p.Val157Gly),Indel,Likely pathogenic,"criteria provided, single submitter",1,missense
+3148384,NM_000546.6(TP53):c.896_899del (p.Leu299fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148387,NM_000546.6(TP53):c.564_581del (p.Ala189_Leu194del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148392,NM_000546.6(TP53):c.325_330del (p.Phe109_Arg110del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148399,NM_000546.6(TP53):c.718dup (p.Ser240fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148403,NM_000546.6(TP53):c.613_618del (p.Tyr205_Leu206del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148411,NM_000546.6(TP53):c.764dup (p.Thr256fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148421,NM_000546.6(TP53):c.846_853dup (p.Glu285fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148427,NM_000546.6(TP53):c.481del (p.Ala161fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148433,NM_000546.6(TP53):c.1100+1G>T,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148445,NM_000546.6(TP53):c.876dup (p.Gly293fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148447,NM_000546.6(TP53):c.316_336del (p.Ser106_Gly112del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3148448,NM_000546.6(TP53):c.708_715del (p.Tyr236_Asn239delinsTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3148457,NM_000546.6(TP53):c.376-6_376del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148462,NM_000546.6(TP53):c.920-2A>C,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148464,NM_000546.6(TP53):c.375_375+1dup,Duplication,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148467,NM_000546.6(TP53):c.86_87delinsT (p.Asn29fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148475,NM_000546.6(TP53):c.368del (p.Thr123fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148488,NM_000546.6(TP53):c.380_384dup (p.Ala129fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148499,NM_000546.6(TP53):c.321_331del (p.Phe109fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148502,NM_000546.6(TP53):c.242_245dup (p.Ala83fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148511,NM_000546.6(TP53):c.64del (p.Leu22fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3148512,NM_000546.6(TP53):c.159dup (p.Phe54fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148530,NM_000546.6(TP53):c.858del (p.Glu287fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148542,NM_000546.6(TP53):c.456del (p.Gly154fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148584,NM_000546.6(TP53):c.314_329del (p.Gly105fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148585,NM_000546.6(TP53):c.1101-2_1101-1inv,Inversion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148607,NM_000546.6(TP53):c.783-8_784del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3148626,NM_000546.6(TP53):c.848delinsCC (p.Arg283fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148627,NM_000546.6(TP53):c.804del (p.Asn268fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148635,NM_000546.6(TP53):c.900_916dup (p.Arg306fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148646,NM_000546.6(TP53):c.477del (p.Met160fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148668,NM_000546.6(TP53):c.838_851delinsTGACCAAAT (p.Arg280_Thr284delinsTer),Indel,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3148674,NM_000546.6(TP53):c.891_892insA (p.Glu298fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148681,NM_000546.6(TP53):c.812dup (p.Val272fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148702,NM_000546.6(TP53):c.657dup (p.Tyr220fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3148820,NM_000546.6(TP53):c.728dup (p.Met243fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3232055,NM_000546.6(TP53):c.380_416del (p.Tyr126_Ser127insTer),Deletion,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3232059,NM_000546.6(TP53):c.643del (p.Ser215fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3232060,NM_000546.6(TP53):c.683_686del (p.Asp228fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+3232061,NM_000546.6(TP53):c.700_702del (p.Tyr234del),Deletion,Likely pathogenic,"criteria provided, single submitter",3,in-frame deletion
+3232062,NM_000546.6(TP53):c.714T>A (p.Cys238Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3232063,NM_000546.6(TP53):c.769del (p.Leu257fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3232064,NM_000546.6(TP53):c.782+2_782+8del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3232065,NM_000546.6(TP53):c.801_818del (p.Asn268_Arg273del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3232066,NM_000546.6(TP53):c.819dup (p.Val274fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3232067,NM_000546.6(TP53):c.837_846del (p.Arg280fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3236859,NM_000546.6(TP53):c.306del (p.Tyr103fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3240615,NM_000546.6(TP53):c.75-7_82delinsA,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3240616,NM_000546.6(TP53):c.917_919+5delinsAGGA,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3252121,NM_000546.6(TP53):c.762del (p.Ile255fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3328154,NM_000546.6(TP53):c.503A>C (p.His168Pro),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",2,missense
+3328155,NM_000546.6(TP53):c.629del (p.Asn210fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3328161,NM_000546.6(TP53):c.266_267del (p.Pro89fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3328165,NM_000546.6(TP53):c.298_310del (p.Gln100fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3328168,NM_000546.6(TP53):c.823dup (p.Cys275fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3328175,NM_000546.6(TP53):c.282del (p.Ser95fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3337086,NM_000546.6(TP53):c.-21_672+21del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3337681,NM_000546.6(TP53):c.330del (p.Leu111fs),Deletion,Pathogenic,"criteria provided, single submitter",2,frameshift
+3340046,NM_000546.6(TP53):c.874A>T (p.Lys292Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3340289,NM_000546.6(TP53):c.293del (p.Pro98fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3366184,NM_000546.6(TP53):c.156_163del (p.Gln52fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3379272,NM_000546.6(TP53):c.619_626dup (p.Asn210fs),Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3383331,NM_000546.6(TP53):c.270del (p.Trp91fs),Deletion,Likely pathogenic,no assertion criteria provided,1,frameshift
+3386125,NM_000546.6(TP53):c.869_870insTGAGGAAGAGAATCTCCGC (p.Lys291fs),Insertion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3386127,NM_000546.6(TP53):c.288_291del (p.Val97fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460297,NM_000546.6(TP53):c.657del (p.Tyr220fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460299,NM_000546.6(TP53):c.461del (p.Gly154fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460313,NM_000546.6(TP53):c.366_369del (p.Thr123fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460315,NM_000546.6(TP53):c.483_493del (p.Ile162fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460318,NM_000546.6(TP53):c.346dup (p.Ser116fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460321,NM_000546.6(TP53):c.951_966del (p.Gln317fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460322,NM_000546.6(TP53):c.97-1_102dup,Duplication,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,splice-site / splice-region
+3460323,NM_000546.6(TP53):c.472_489del (p.Arg158_Tyr163del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3460329,NM_000546.6(TP53):c.91dup (p.Val31fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3460335,NM_000546.6(TP53):c.637_639delinsTGG (p.Arg213Trp),Indel,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,missense
+3460337,NM_000546.6(TP53):c.268_275dup (p.Leu93fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3572139,NM_000546.6(TP53):c.131_143del (p.Met44fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3572140,NM_000546.6(TP53):c.448_455del (p.Thr150fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3572143,NM_000546.6(TP53):c.560-28_560-1del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3602769,NM_000546.6(TP53):c.440T>G (p.Val147Gly),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,missense
+3602770,NM_000546.6(TP53):c.878_882del (p.Gly293fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3602771,NM_000546.6(TP53):c.1006G>T (p.Glu336Ter),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3634432,NM_000546.6(TP53):c.337T>C (p.Phe113Leu),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+3643356,NM_000546.6(TP53):c.182del (p.Asp61fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3645961,NM_000546.6(TP53):c.875_893dup (p.Leu299fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3653018,NM_000546.6(TP53):c.1049del (p.Leu350fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3653030,NM_000546.6(TP53):c.321_344del (p.Gly108_His115del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3647406,NM_000546.6(TP53):c.372_375+13del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3643675,NM_000546.6(TP53):c.436_437del (p.Trp146fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+3648604,NM_000546.6(TP53):c.432_444del (p.Gln144fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3648605,NM_000546.6(TP53):c.405C>A (p.Cys135Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,nonsense (stop-gain)
+3651622,NM_000546.6(TP53):c.97-5_98del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3654951,NM_000546.6(TP53):c.768dup (p.Leu257fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3655213,NM_000546.6(TP53):c.199_200del (p.Pro67fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3657921,NM_000546.6(TP53):c.994-3_1000del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3660962,NM_000546.6(TP53):c.415_432del (p.Lys139_Gln144del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3658934,NM_000546.6(TP53):c.497C>A (p.Ser166Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3658966,NM_000546.6(TP53):c.409del (p.Leu137fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3662503,NM_000546.6(TP53):c.376-5_382del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3664024,NM_000546.6(TP53):c.845_846insCACAAGAG (p.Arg283fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+3660299,NM_000546.6(TP53):c.288dup (p.Val97fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3658062,NM_000546.6(TP53):c.518del (p.Val173fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3660043,NM_000546.6(TP53):c.916_917dup (p.Ala307fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3661430,NM_000546.6(TP53):c.243_244del (p.Pro82fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+3673025,NM_000546.6(TP53):c.69G>A (p.Trp23Ter),single nucleotide variant,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+3724593,NM_000546.6(TP53):c.495_498dup (p.Gln167fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+3724944,NM_000546.6(TP53):c.848_851del (p.Arg283fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3722426,NM_000546.6(TP53):c.1001_1006dup (p.Arg335_Glu336insGlyArg),Duplication,Likely pathogenic,"criteria provided, single submitter",1,in-frame insertion
+3722647,NM_000546.6(TP53):c.419_427del (p.Thr140_Val143delinsMet),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+3727834,NM_000546.6(TP53):c.979_993+7del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3729413,NM_000546.6(TP53):c.783-7_794del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3729480,NM_000546.6(TP53):c.654_655insT (p.Pro219fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3717011,NM_000546.6(TP53):c.846del (p.Arg283fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3725718,NM_000546.6(TP53):c.239del (p.Pro80fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3764560,NM_000546.6(TP53):c.646_663del (p.Val216_Glu221del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3766516,NM_000546.6(TP53):c.441_442insCTTC (p.Asp148fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3773522,NM_000546.6(TP53):c.783-4_803delinsC,Indel,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3773528,NM_000546.6(TP53):c.1054_1055del (p.Asp352fs),Deletion,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3774484,NM_000546.6(TP53):c.861del (p.Asn288fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3780735,NM_000546.6(TP53):c.673-39G>A,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3809672,NM_000546.6(TP53):c.546C>A (p.Cys182Ter),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+3809678,NM_000546.6(TP53):c.457_460dup (p.Gly154fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+3809680,NM_000546.6(TP53):c.559_559+6del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3809681,NM_000546.6(TP53):c.763_767delinsCTG (p.Ile255fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3809682,NM_000546.6(TP53):c.353del (p.Thr118fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3809685,NM_000546.6(TP53):c.436_457del (p.Trp146fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3809686,NM_000546.6(TP53):c.763_766delinsCT (p.Ile255fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+3809690,NM_000546.6(TP53):c.436_456del (p.Trp146_Pro152del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+3893309,NM_000546.6(TP53):c.404G>C (p.Cys135Ser),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+3893669,NM_000546.6(TP53):c.586del (p.Arg196fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+3903838,NM_000546.6(TP53):c.783-1G>C,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+3972439,NM_000546.6(TP53):c.671del (p.Glu224fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3972440,NM_000546.6(TP53):c.942del (p.Ser315fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+3972447,NM_000546.6(TP53):c.920-2del,Deletion,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",3,splice-site / splice-region
+3972454,NM_000546.6(TP53):c.315del (p.Ser106fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+3972460,NM_000546.6(TP53):c.718A>T (p.Ser240Cys),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+3972465,NM_000546.6(TP53):c.78del (p.Pro27fs),Deletion,Pathogenic,"criteria provided, multiple submitters, no conflicts",3,frameshift
+4055875,NM_000546.6(TP53):c.816_864del (p.Arg273fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4056245,NM_000546.6(TP53):c.370T>C (p.Cys124Arg),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+4070950,NM_000546.6(TP53):c.326_327dup (p.Arg110fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4082396,NM_000546.6(TP53):c.823del (p.Cys275fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4082532,NM_000546.6(TP53):c.771_772delinsAA (p.Glu258Lys),Indel,Likely pathogenic,"criteria provided, single submitter",1,missense
+4189257,NM_000546.6(TP53):c.559+1G>C,single nucleotide variant,Pathogenic,"criteria provided, single submitter",2,splice-site / splice-region
+4189258,NM_000546.6(TP53):c.717C>A (p.Asn239Lys),single nucleotide variant,Pathogenic,"criteria provided, single submitter",1,missense
+4189260,NM_000546.6(TP53):c.875_876dup (p.Gly293fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4189266,NM_000546.6(TP53):c.869del (p.Arg290fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4189267,NM_000546.6(TP53):c.672_672+6del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4189270,NM_000546.6(TP53):c.455_459del (p.Pro152fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4189272,NM_000546.6(TP53):c.864dup (p.Leu289fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4189273,NM_000546.6(TP53):c.535_543del (p.His179_Arg181del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+4189276,NM_000546.6(TP53):c.476_480delinsGGT (p.Ala159fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+4189278,NM_000546.6(TP53):c.470dup (p.Arg158fs),Duplication,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+4279056,NM_000546.6(TP53):c.391A>C (p.Asn131His),single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,missense
+4294233,NM_000546.6(TP53):c.940_952del (p.Ser314fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4532981,NM_000546.6(TP53):c.330_331insAAACCGT (p.Leu111fs),Insertion,Pathogenic,"criteria provided, multiple submitters, no conflicts",2,frameshift
+4532982,NM_000546.6(TP53):c.342_355delinsC (p.Leu114fs),Indel,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4532983,NM_000546.6(TP53):c.713_714delinsA (p.Met237_Cys238insTer),Indel,Likely pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+4533295,NM_000546.6(TP53):c.322_332delinsATTCA (p.Gly108_Leu111delinsIleGln),Indel,Likely pathogenic,reviewed by expert panel,1,in-frame delins
+4552962,NM_000546.6(TP53):c.648_666delinsTTCC (p.Val217_Pro222delinsSer),Indel,Likely pathogenic,"criteria provided, single submitter",1,in-frame delins
+4553001,NM_000546.6(TP53):c.673-96_673del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4553010,NM_000546.6(TP53):c.503del (p.His168fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4553048,NM_000546.6(TP53):c.265_272del (p.Pro89fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4553088,NM_000546.6(TP53):c.322_329delinsATTCTGGGCTACAT (p.Gly108_Arg110delinsIleLeuGlyTyrIle),Indel,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+4553112,NM_000546.6(TP53):c.791_808delinsACTGGGACGGAACAGC (p.Leu264fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+4553134,NM_000546.6(TP53):c.142_151del (p.Asp48fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4553149,NM_000546.6(TP53):c.153_159dup (p.Phe54fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4685939,NM_000546.6(TP53):c.838A>T (p.Arg280Ter),single nucleotide variant,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",2,nonsense (stop-gain)
+4686570,NM_000546.6(TP53):c.1168_1171dup (p.Asp391delinsAlaTer),Duplication,Likely pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+4690223,NM_000546.6(TP53):c.1096_1100+9del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4714010,NM_000546.6(TP53):c.47_63dup (p.Leu22fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4717598,NM_000546.6(TP53):c.575_580del (p.Gln192_His193del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+4717601,NC_000017.11:g.7673816_7673839del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+4719111,NC_000017.11:g.7674291del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+4713457,NM_000546.6(TP53):c.86dup (p.Asn29fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4716542,NM_000546.6(TP53):c.581_586del (p.Leu194_Ile195del),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame deletion
+4719549,NM_000546.6(TP53):c.599_616del (p.Asn200_Leu206delinsMet),Deletion,Pathogenic,"criteria provided, single submitter",1,in-frame delins
+4726314,NM_000546.6(TP53):c.376-3_376-1del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4726444,NM_000546.6(TP53):c.317_339del (p.Ser106fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4728147,NM_000546.6(TP53):c.1034dup (p.Asn345fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4723989,NM_000546.6(TP53):c.190_197del (p.Pro64fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4732605,NM_000546.6(TP53):c.43del (p.Ser15fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4732672,NM_000546.6(TP53):c.549dup (p.Asp184fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4732868,NM_000546.6(TP53):c.184_187dup (p.Ala63fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4735897,NM_000546.6(TP53):c.377del (p.Tyr126fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4723690,NM_000546.6(TP53):c.885_904del (p.His296fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4725408,NM_000546.6(TP53):c.96+34_184del,Deletion,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4726990,NM_000546.6(TP53):c.218_219dup (p.Ala74fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4733780,NM_000546.6(TP53):c.494dup (p.Ser166fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4819605,NM_000546.6(TP53):c.672+2_672+3delinsAA,Indel,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4824209,NM_000546.6(TP53):c.203_204dup (p.Ala69fs),Microsatellite,Pathogenic,"criteria provided, single submitter",1,frameshift
+4828555,NM_000546.6(TP53):c.448_453del (p.Thr150_Pro151del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+4842679,NM_000546.6(TP53):c.407_420del (p.Gln136fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4849844,NC_000017.11:g.(?_7590677)_(7593019_?)del,Deletion,Pathogenic,"criteria provided, single submitter",1,large genomic deletion/duplication
+4855662,NM_000546.6(TP53):c.1100+1G>C,single nucleotide variant,Likely pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+4856711,NM_000546.6(TP53):c.1000_1004delinsTGGTGC (p.Gly334fs),Indel,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865863,NM_000546.6(TP53):c.439dup (p.Val147fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865864,NM_000546.6(TP53):c.1014del (p.Phe338fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865865,NM_000546.6(TP53):c.1003del (p.Arg335fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865869,NM_000546.6(TP53):c.398del (p.Met133fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865870,NM_000546.6(TP53):c.546_559del (p.Cys182fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865873,NM_000546.6(TP53):c.486_489del (p.Tyr163fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865875,NM_000546.6(TP53):c.564_573del (p.Ala189fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865877,NM_000546.6(TP53):c.930del (p.Asn310fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865878,NM_000546.6(TP53):c.876_877del (p.Glu294fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+4865881,NM_000546.6(TP53):c.574_582del (p.Gln192_Leu194del),Deletion,Likely pathogenic,"criteria provided, single submitter",1,in-frame deletion
+4884299,NM_000546.6(TP53):c.708dup (p.Met237fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4886790,GRCh38/hg38 17p13.1(chr17:7674702-7677679)x1,copy number loss,Likely pathogenic,no assertion criteria provided,1,large genomic deletion/duplication
+4933278,NM_000546.6(TP53):c.928_929dup (p.Asn310fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4933281,NM_000546.6(TP53):c.780dup (p.Ser261fs),Duplication,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4933282,NM_000546.6(TP53):c.722_738del (p.Ser240_Ser241insTer),Deletion,Likely pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)
+4933283,NM_000546.6(TP53):c.532_535del (p.His178fs),Deletion,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+4933284,NM_000546.6(TP53):c.328delinsTTGCATTCTGG (p.Arg110fs),Indel,Likely pathogenic,"criteria provided, single submitter",1,frameshift
+5031070,NM_000546.6(TP53):c.994-6_994-1del,Deletion,Pathogenic,"criteria provided, single submitter",1,splice-site / splice-region
+5031073,NM_000546.6(TP53):c.865del (p.Leu289fs),Deletion,Pathogenic,"criteria provided, single submitter",1,frameshift
+5031074,NM_000546.6(TP53):c.230_231dup (p.Ala78fs),Duplication,Pathogenic,"criteria provided, single submitter",1,frameshift
+5031075,NM_000546.6(TP53):c.655_656insG (p.Pro219fs),Insertion,Pathogenic,"criteria provided, single submitter",1,frameshift
+5031077,NM_000546.6(TP53):c.1028_1035dup (p.Glu346delinsSerTer),Duplication,Pathogenic,"criteria provided, single submitter",1,nonsense (stop-gain)

@@ -1,0 +1,14 @@
+consequence,Likely pathogenic,Pathogenic,Pathogenic/Likely pathogenic,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance"
+frameshift,36,469,23,0
+in-frame deletion,27,32,8,0
+in-frame delins,5,7,0,0
+in-frame duplication,2,0,0,0
+in-frame insertion,1,2,0,0
+large genomic deletion/duplication,5,11,0,0
+missense,47,86,122,1
+nonsense (stop-gain),7,106,13,0
+splice-site / splice-region,69,40,44,0
+start-loss,0,1,0,0
+stop-loss / extension,1,0,0,0
+synonymous,1,1,5,0
+unknown — p.?,0,1,0,0

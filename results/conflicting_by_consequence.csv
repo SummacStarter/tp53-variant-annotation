@@ -1,0 +1,537 @@
+VariationID,Name,Type,ClinicalSignificance,ReviewStatus,NumberSubmitters,consequence
+12350,NM_000546.6(TP53):c.755T>C (p.Leu252Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+12367,NM_000546.6(TP53):c.974G>T (p.Gly325Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",9,missense
+12372,NM_000546.6(TP53):c.770T>A (p.Leu257Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+12382,NM_000546.6(TP53):c.566C>T (p.Ala189Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",14,missense
+39420,NM_000546.6(TP53):c.542G>T (p.Arg181Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+41723,NM_000546.6(TP53):c.31G>C (p.Glu11Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",18,missense
+80710,NM_000546.6(TP53):c.400T>C (p.Phe134Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+100814,NM_000546.6(TP53):c.587G>T (p.Arg196Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+127804,NM_000546.6(TP53):c.173C>G (p.Pro58Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",14,missense
+127810,NM_000546.6(TP53):c.466C>T (p.Arg156Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",16,missense
+127813,NM_000546.6(TP53):c.485T>G (p.Ile162Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+127818,NM_000546.6(TP53):c.604C>T (p.Arg202Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",13,missense
+127822,NM_000546.6(TP53):c.737T>G (p.Met246Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+127827,NM_000546.6(TP53):c.91G>A (p.Val31Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",20,missense
+135358,NM_000546.6(TP53):c.605G>A (p.Arg202His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+140943,NM_000546.6(TP53):c.642T>G (p.His214Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",13,missense
+141098,NM_000546.6(TP53):c.358A>G (p.Lys120Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+141331,NM_000546.6(TP53):c.1082G>A (p.Gly361Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+141464,NM_000546.6(TP53):c.125A>G (p.Asp42Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+141583,NM_000546.6(TP53):c.1120G>A (p.Gly374Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+141762,NM_000546.6(TP53):c.404G>A (p.Cys135Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+141781,NM_000546.6(TP53):c.859G>A (p.Glu287Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+141881,NM_000546.6(TP53):c.745A>T (p.Arg249Trp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+141956,NM_000546.6(TP53):c.248C>A (p.Ala83Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+141967,NM_000546.6(TP53):c.256G>A (p.Ala86Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+141988,NM_000546.6(TP53):c.391A>T (p.Asn131Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+142012,NM_000546.6(TP53):c.644G>C (p.Ser215Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+142050,NM_000546.6(TP53):c.434T>C (p.Leu145Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+142105,NM_000546.6(TP53):c.1072G>A (p.Glu358Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+142134,NM_000546.6(TP53):c.770T>G (p.Leu257Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+142183,NM_000546.6(TP53):c.706T>G (p.Tyr236Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+142241,NM_000546.6(TP53):c.746G>A (p.Arg249Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+142381,NM_000546.6(TP53):c.1100+13A>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+142552,NM_000546.6(TP53):c.1079G>T (p.Gly360Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",10,missense
+142689,NM_000546.6(TP53):c.19G>C (p.Asp7His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+142702,NM_000546.6(TP53):c.910A>G (p.Thr304Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+142846,NM_000546.6(TP53):c.1015G>A (p.Glu339Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",13,missense
+142863,NM_000546.6(TP53):c.171C>A (p.Asp57Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+142916,NM_000546.6(TP53):c.787A>G (p.Asn263Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",12,missense
+142995,NM_000546.6(TP53):c.119T>C (p.Met40Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+161397,NM_000546.6(TP53):c.665C>T (p.Pro222Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",17,missense
+161517,NM_000546.6(TP53):c.839G>T (p.Arg280Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+182950,NM_000546.6(TP53):c.993+326_993+341del,Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+182948,NM_000546.6(TP53):c.782+12C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,splice-site/splice-region
+182967,NM_000546.6(TP53):c.752T>G (p.Ile251Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+182936,NM_000546.6(TP53):c.728T>C (p.Met243Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+182934,NM_000546.6(TP53):c.709A>G (p.Met237Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+182966,NM_000546.6(TP53):c.707A>C (p.Tyr236Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+182931,NM_000546.6(TP53):c.575A>G (p.Gln192Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+182929,NM_000546.6(TP53):c.475G>C (p.Ala159Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+182962,NM_000546.6(TP53):c.289G>C (p.Val97Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+182923,NM_000546.6(TP53):c.266C>T (p.Pro89Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+183071,NM_000546.6(TP53):c.649G>A (p.Val217Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+186611,NM_000546.6(TP53):c.1135C>T (p.Arg379Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+186887,NM_000546.6(TP53):c.1078G>A (p.Gly360Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+186086,NM_000546.6(TP53):c.1000G>A (p.Gly334Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+185487,NM_000546.6(TP53):c.920-5C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",11,splice-site/splice-region
+185722,NM_000546.6(TP53):c.830G>A (p.Cys277Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",10,missense
+186737,NM_000546.6(TP53):c.736A>C (p.Met246Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+185822,NM_000546.6(TP53):c.578A>T (p.His193Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+187052,NM_000546.6(TP53):c.487T>G (p.Tyr163Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+186179,NM_000546.6(TP53):c.464C>G (p.Thr155Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+186594,NM_000546.6(TP53):c.431A>C (p.Gln144Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+185918,NM_000546.6(TP53):c.419C>A (p.Thr140Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+185593,NM_000546.6(TP53):c.376-2dup,Duplication,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",14,splice-site/splice-region
+183748,NM_000546.6(TP53):c.374C>T (p.Thr125Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",22,missense
+186132,NM_000546.6(TP53):c.305C>T (p.Thr102Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+184839,NM_000546.6(TP53):c.141G>A (p.Pro47=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",14,synonymous
+186313,NM_000546.6(TP53):c.100C>G (p.Pro34Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+185157,NM_000546.6(TP53):c.100C>A (p.Pro34Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+185581,NM_000546.6(TP53):c.83A>T (p.Glu28Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+184183,NM_000546.6(TP53):c.66A>G (p.Leu22=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",11,synonymous
+188151,NM_000546.6(TP53):c.1087A>G (p.Arg363Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+198096,NM_000546.6(TP53):c.560-9T>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+198431,NM_000546.6(TP53):c.698ACTACA[1] (p.Asn235_Tyr236del),Microsatellite,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,in-frame deletion
+216475,NM_000546.6(TP53):c.964C>T (p.Pro322Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+216474,NM_000546.6(TP53):c.919+5G>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+216466,NM_000546.6(TP53):c.388C>T (p.Leu130Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+230970,NM_000546.6(TP53):c.1115A>G (p.Lys372Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+231146,NM_000546.6(TP53):c.1101-1G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",10,splice-site/splice-region
+230306,NM_000546.6(TP53):c.1079G>A (p.Gly360Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+230534,NM_000546.6(TP53):c.1073A>T (p.Glu358Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",9,missense
+234067,NM_000546.6(TP53):c.930C>A (p.Asn310Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+232468,NM_000546.6(TP53):c.919+3A>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+230695,NM_000546.6(TP53):c.908G>A (p.Ser303Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+230208,NM_000546.6(TP53):c.877G>A (p.Gly293Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+232683,NM_000546.6(TP53):c.827C>A (p.Ala276Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+233323,NM_000546.6(TP53):c.815T>G (p.Val272Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+233303,NM_000546.6(TP53):c.797G>T (p.Gly266Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+232289,NM_000546.6(TP53):c.764T>A (p.Ile255Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+234036,NM_000546.6(TP53):c.715A>G (p.Asn239Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",9,missense
+233946,NM_000546.6(TP53):c.657_668del (p.Tyr220_Pro223del),Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,in-frame deletion
+231661,NM_000546.6(TP53):c.604C>G (p.Arg202Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+232344,NM_000546.6(TP53):c.586C>G (p.Arg196Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+234061,NM_000546.6(TP53):c.569C>G (p.Pro190Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+230368,NM_000546.6(TP53):c.233C>G (p.Ala78Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+232750,NM_000546.6(TP53):c.214C>A (p.Pro72Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+231133,NM_000546.6(TP53):c.146A>G (p.Asp49Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+233248,NM_000546.6(TP53):c.14A>G (p.Gln5Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+237956,NM_000546.6(TP53):c.845G>A (p.Arg282Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15,missense
+237952,NM_000546.6(TP53):c.652G>A (p.Val218Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+237949,NM_000546.6(TP53):c.38C>T (p.Pro13Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+246388,NM_000546.6(TP53):c.698A>G (p.His233Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+245673,NM_000546.6(TP53):c.655C>T (p.Pro219Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+246343,NM_000546.6(TP53):c.390CAA[1] (p.Asn131del),Microsatellite,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,in-frame deletion
+246049,NM_000546.6(TP53):c.134T>C (p.Leu45Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+256602,NM_000546.6(TP53):c.559+8G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,splice-site/splice-region
+265357,NM_000546.6(TP53):c.734G>C (p.Gly245Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+265337,NM_000546.6(TP53):c.643A>G (p.Ser215Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",11,missense
+372008,NM_000546.6(TP53):c.993+227A>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+371964,NM_000546.6(TP53):c.673-37C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,splice-site/splice-region
+371949,NM_000546.6(TP53):c.74+9A>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+376016,NM_000546.6(TP53):c.518T>G (p.Val173Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376561,NM_000546.6(TP53):c.405C>G (p.Cys135Trp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376562,NM_000546.6(TP53):c.403T>A (p.Cys135Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376565,NM_000546.6(TP53):c.421T>C (p.Cys141Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376568,NM_000546.6(TP53):c.422G>T (p.Cys141Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376570,NM_000546.6(TP53):c.526T>A (p.Cys176Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376571,NM_000546.6(TP53):c.526T>G (p.Cys176Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376572,NM_000546.6(TP53):c.528C>G (p.Cys176Trp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",10,missense
+376573,NM_000546.6(TP53):c.526T>C (p.Cys176Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376578,NM_000546.6(TP53):c.725G>T (p.Cys242Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376579,NM_000546.6(TP53):c.724T>A (p.Cys242Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376581,NM_000546.6(TP53):c.724T>G (p.Cys242Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376583,NM_000546.6(TP53):c.824G>C (p.Cys275Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376584,NM_000546.6(TP53):c.823T>C (p.Cys275Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376590,NM_000546.6(TP53):c.857A>G (p.Glu286Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376591,NM_000546.6(TP53):c.856G>C (p.Glu286Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376594,NM_000546.6(TP53):c.809T>C (p.Phe270Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376596,NM_000546.6(TP53):c.808T>A (p.Phe270Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376597,NM_000546.6(TP53):c.809T>G (p.Phe270Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376599,NM_000546.6(TP53):c.730G>T (p.Gly244Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376604,NM_000546.6(TP53):c.733G>C (p.Gly245Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376608,NM_000546.6(TP53):c.536A>T (p.His179Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376609,NM_000546.6(TP53):c.535C>A (p.His179Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376611,NM_000546.6(TP53):c.536A>C (p.His179Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376613,NM_000546.6(TP53):c.577C>G (p.His193Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376617,NM_000546.6(TP53):c.583A>T (p.Ile195Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376618,NM_000546.6(TP53):c.584T>A (p.Ile195Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376619,NM_000546.6(TP53):c.584T>G (p.Ile195Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376621,NM_000546.6(TP53):c.763A>T (p.Ile255Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376622,NM_000546.6(TP53):c.764T>G (p.Ile255Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376623,NM_000546.6(TP53):c.764T>C (p.Ile255Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376626,NM_000546.6(TP53):c.394A>G (p.Lys132Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376627,NM_000546.6(TP53):c.395A>C (p.Lys132Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376628,NM_000546.6(TP53):c.394A>C (p.Lys132Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376629,NM_000546.6(TP53):c.395A>T (p.Lys132Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376638,NM_000546.6(TP53):c.716A>C (p.Asn239Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376644,NM_000546.6(TP53):c.833C>G (p.Pro278Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376645,NM_000546.6(TP53):c.832C>G (p.Pro278Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376650,NM_000546.6(TP53):c.638G>T (p.Arg213Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376651,NM_000546.6(TP53):c.637C>G (p.Arg213Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376653,NM_000546.6(TP53):c.746G>T (p.Arg249Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376654,NM_000546.6(TP53):c.745A>G (p.Arg249Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376657,NM_000546.6(TP53):c.839G>A (p.Arg280Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376658,NM_000546.6(TP53):c.838A>G (p.Arg280Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+376660,NM_000546.6(TP53):c.644G>T (p.Ser215Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376661,NM_000546.6(TP53):c.645T>G (p.Ser215Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+376662,NM_000546.6(TP53):c.644G>A (p.Ser215Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376666,NM_000546.6(TP53):c.373A>C (p.Thr125Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376669,NM_000546.6(TP53):c.518T>A (p.Val173Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376670,NM_000546.6(TP53):c.646G>T (p.Val216Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376671,NM_000546.6(TP53):c.647T>G (p.Val216Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376673,NM_000546.6(TP53):c.815T>A (p.Val272Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376674,NM_000546.6(TP53):c.820G>T (p.Val274Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+376675,NM_000546.6(TP53):c.821T>A (p.Val274Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376676,NM_000546.6(TP53):c.821T>G (p.Val274Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+376677,NM_000546.6(TP53):c.821T>C (p.Val274Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376678,NM_000546.6(TP53):c.820G>C (p.Val274Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376679,NM_000546.6(TP53):c.487T>A (p.Tyr163Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376684,NM_000546.6(TP53):c.613T>A (p.Tyr205Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+376688,NM_000546.6(TP53):c.658T>A (p.Tyr220Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+376689,NM_000546.6(TP53):c.658T>G (p.Tyr220Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+376690,NM_000546.6(TP53):c.701A>C (p.Tyr234Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+376694,NM_000546.6(TP53):c.706T>A (p.Tyr236Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+386420,NM_000546.6(TP53):c.471C>A (p.Val157=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,synonymous
+384596,NM_000546.6(TP53):c.-11G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+385614,NM_000546.6(TP53):c.717C>G (p.Asn239Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+389752,NM_000546.6(TP53):c.-12C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+381768,NM_000546.6(TP53):c.1101-3C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+389644,NM_000546.6(TP53):c.325T>G (p.Phe109Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+379265,NM_000546.6(TP53):c.96+15T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+414029,NM_000546.6(TP53):c.993+8G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+414025,NM_000546.6(TP53):c.783-4G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+406585,NM_000546.6(TP53):c.951G>T (p.Gln317His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+406589,NM_000546.6(TP53):c.932A>G (p.Asn311Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+414026,NM_000546.6(TP53):c.663G>A (p.Glu221=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,synonymous
+406591,NM_000546.6(TP53):c.905G>A (p.Gly302Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+406590,NM_000546.6(TP53):c.773A>G (p.Glu258Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+406567,NM_000546.6(TP53):c.727A>G (p.Met243Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+406565,NM_000546.6(TP53):c.132G>A (p.Met44Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+406609,NM_000546.6(TP53):c.103T>A (p.Leu35Met),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+406576,NM_000546.6(TP53):c.673-9del,Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,splice-site/splice-region
+406592,NM_000546.6(TP53):c.664C>T (p.Pro222Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+406583,NM_000546.6(TP53):c.530C>T (p.Pro177Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+406600,NM_000546.6(TP53):c.79C>A (p.Pro27Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+414030,NM_000546.6(TP53):c.920-5C>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+406566,NM_000546.6(TP53):c.811G>A (p.Glu271Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+406598,NM_000546.6(TP53):c.747G>C (p.Arg249Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+406596,NM_000546.6(TP53):c.646G>C (p.Val216Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+406608,NM_000546.6(TP53):c.139C>A (p.Pro47Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+406582,NM_000546.6(TP53):c.11C>G (p.Pro4Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+406587,NM_000546.6(TP53):c.941C>T (p.Ser314Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+414028,NM_000546.6(TP53):c.924G>C (p.Leu308=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,synonymous
+406595,NM_000546.6(TP53):c.740A>G (p.Asn247Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+421319,NM_000546.6(TP53):c.992A>G (p.Gln331Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+420950,NM_000546.6(TP53):c.970G>C (p.Asp324His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+420974,NM_000546.6(TP53):c.884C>T (p.Pro295Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+422130,NM_000546.6(TP53):c.861G>C (p.Glu287Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",9,missense
+419354,NM_000546.6(TP53):c.783-16_783-15del,Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+419040,NM_000546.6(TP53):c.686G>A (p.Cys229Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+420137,NM_000546.6(TP53):c.685T>C (p.Cys229Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+423887,NM_000546.6(TP53):c.521G>A (p.Arg174Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+422295,NM_000546.6(TP53):c.482C>A (p.Ala161Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+422563,NM_000546.6(TP53):c.457C>T (p.Pro153Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+421437,NM_000546.6(TP53):c.399G>A (p.Met133Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+418693,NM_000546.6(TP53):c.31G>A (p.Glu11Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+428893,NM_000546.6(TP53):c.826G>C (p.Ala276Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+428889,NM_000546.6(TP53):c.785G>T (p.Gly262Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+428886,NM_000546.6(TP53):c.737T>C (p.Met246Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+428909,NM_000546.6(TP53):c.514G>T (p.Val172Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+428866,NM_000546.6(TP53):c.503A>G (p.His168Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+428887,NM_000546.6(TP53):c.470T>C (p.Val157Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+428863,NM_000546.6(TP53):c.442G>T (p.Asp148Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+428871,NM_000546.6(TP53):c.376T>A (p.Tyr126Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+439320,NM_000546.6(TP53):c.752T>C (p.Ile251Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+439319,NM_000546.6(TP53):c.617T>C (p.Leu206Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+444396,NM_000546.6(TP53):c.478A>G (p.Met160Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+449512,NM_000546.6(TP53):c.724T>C (p.Cys242Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+458522,NM_000546.6(TP53):c.1165G>A (p.Gly389Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+458575,NM_000546.6(TP53):c.925C>T (p.Pro309Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+458571,NM_000546.6(TP53):c.850A>T (p.Thr284Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+458562,NM_000546.6(TP53):c.770T>C (p.Leu257Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+458541,NM_000546.6(TP53):c.377A>G (p.Tyr126Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",9,missense
+458536,NM_000546.6(TP53):c.341T>C (p.Leu114Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+458528,NM_000546.6(TP53):c.229C>A (p.Pro77Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+458516,NM_000546.6(TP53):c.1085G>A (p.Ser362Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+458556,NM_000546.6(TP53):c.677G>T (p.Gly226Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+458544,NM_000546.6(TP53):c.463A>G (p.Thr155Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+458568,NM_000546.6(TP53):c.835G>A (p.Gly279Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+458546,NM_000546.6(TP53):c.516T>G (p.Val172=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,synonymous
+458532,NM_000546.6(TP53):c.289G>T (p.Val97Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+458531,NM_000546.6(TP53):c.26G>A (p.Ser9Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+458515,NM_000546.6(TP53):c.1084A>T (p.Ser362Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+458574,NM_000546.6(TP53):c.917G>A (p.Arg306Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",11,missense
+458567,NM_000546.6(TP53):c.830G>T (p.Cys277Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+458543,NM_000546.6(TP53):c.388C>G (p.Leu130Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+481148,NM_000546.6(TP53):c.1054G>T (p.Asp352Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+485050,NM_000546.6(TP53):c.1160C>G (p.Thr387Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+485038,NM_000546.6(TP53):c.1104C>G (p.His368Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+485030,NM_000546.6(TP53):c.533A>C (p.His178Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+482226,NM_000546.6(TP53):c.1014C>G (p.Phe338Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+480952,NM_000546.6(TP53):c.974G>A (p.Gly325Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+485032,NM_000546.6(TP53):c.443A>C (p.Asp148Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480760,NM_000546.6(TP53):c.434T>A (p.Leu145Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+480749,NM_000546.6(TP53):c.1133C>G (p.Ser378Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+480751,NM_000546.6(TP53):c.406C>G (p.Gln136Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480752,NM_000546.6(TP53):c.384T>C (p.Pro128=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,synonymous
+485048,NM_000546.6(TP53):c.1085G>T (p.Ser362Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+485044,NM_000546.6(TP53):c.825T>G (p.Cys275Trp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+481025,NM_000546.6(TP53):c.376-4A>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+481098,NM_000546.6(TP53):c.160T>C (p.Phe54Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+481022,NM_000546.6(TP53):c.1048C>T (p.Leu350Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+480736,NM_000546.6(TP53):c.673G>A (p.Val225Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+485034,NM_000546.6(TP53):c.776A>T (p.Asp259Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+485039,NM_000546.6(TP53):c.712T>A (p.Cys238Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+482214,NM_000546.6(TP53):c.694A>C (p.Ile232Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+480953,NM_000546.6(TP53):c.400T>A (p.Phe134Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480743,NM_000546.6(TP53):c.382C>A (p.Pro128Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",8,missense
+480733,NM_000546.6(TP53):c.275C>T (p.Pro92Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+480734,NM_000546.6(TP53):c.263C>T (p.Ala88Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+482230,NM_000546.6(TP53):c.454C>T (p.Pro152Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+485023,NM_000546.6(TP53):c.214C>T (p.Pro72Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+482211,NM_000546.6(TP53):c.98C>A (p.Ser33Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+485040,NM_000546.6(TP53):c.121G>A (p.Asp41Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480755,NM_000546.6(TP53):c.1038G>C (p.Glu346Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480738,NM_000546.6(TP53):c.1004G>A (p.Arg335His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+480740,NM_000546.6(TP53):c.973G>A (p.Gly325Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+486997,NM_000546.6(TP53):c.920-3T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+481049,NM_000546.6(TP53):c.902C>T (p.Pro301Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480951,NM_000546.6(TP53):c.871A>G (p.Lys291Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+482233,NM_000546.6(TP53):c.673-4C>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+480735,NM_000546.6(TP53):c.548C>T (p.Ser183Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+482232,NM_000546.6(TP53):c.493C>A (p.Gln165Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+482231,NM_000546.6(TP53):c.470T>A (p.Val157Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+482217,NM_000546.6(TP53):c.385G>A (p.Ala129Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+480741,NM_000546.6(TP53):c.343C>A (p.His115Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+482216,NM_000546.6(TP53):c.244C>G (p.Pro82Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+480745,NM_000546.6(TP53):c.198G>A (p.Met66Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+481176,NM_000546.6(TP53):c.80C>T (p.Pro27Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+485028,NM_000546.6(TP53):c.38C>G (p.Pro13Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+490172,NM_000546.6(TP53):c.4G>A (p.Glu2Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+492626,NM_000546.6(TP53):c.920-17C>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,splice-site/splice-region
+492628,NM_000546.6(TP53):c.96+12G>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+492589,NM_000546.6(TP53):c.73C>T (p.Leu25=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+492651,NM_000546.6(TP53):c.993+313G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+492627,NM_000546.6(TP53):c.953C>T (p.Pro318Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+492577,NM_000546.6(TP53):c.402T>C (p.Phe134=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,synonymous
+492587,NM_000546.6(TP53):c.673-3T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+492574,NM_000546.6(TP53):c.1177G>A (p.Asp393Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+492648,NM_000546.6(TP53):c.993+309C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+492575,NM_000546.6(TP53):c.334G>A (p.Gly112Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+496047,NM_000546.6(TP53):c.27C>G (p.Ser9Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+496049,NM_000546.6(TP53):c.865C>G (p.Leu289Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+512357,NM_000546.6(TP53):c.993+4C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+515187,NM_000546.6(TP53):c.782+6G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,splice-site/splice-region
+528241,NM_000546.6(TP53):c.1064C>T (p.Ala355Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+528273,NM_000546.6(TP53):c.947C>T (p.Pro316Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+528235,NM_000546.6(TP53):c.631A>C (p.Thr211Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+528266,NM_000546.6(TP53):c.229C>T (p.Pro77Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+528260,NM_000546.6(TP53):c.206C>T (p.Ala69Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+528277,NM_000546.6(TP53):c.75-8T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+528240,NM_000546.6(TP53):c.931A>C (p.Asn311His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+528236,NM_000546.6(TP53):c.293C>T (p.Pro98Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+528269,NM_000546.6(TP53):c.766A>C (p.Thr256Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+528254,NM_000546.6(TP53):c.752T>A (p.Ile251Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+528249,NM_000546.6(TP53):c.653T>G (p.Val218Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+528258,NM_000546.6(TP53):c.35C>T (p.Pro12Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+565601,NM_000546.6(TP53):c.782+3C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+567972,NM_000546.6(TP53):c.110C>T (p.Ser37Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+583101,NM_000546.6(TP53):c.242C>T (p.Thr81Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+575773,NM_000546.6(TP53):c.205G>A (p.Ala69Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+569629,NM_000546.6(TP53):c.116C>T (p.Ala39Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+581024,NM_000546.6(TP53):c.950A>G (p.Gln317Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+580807,NM_000546.6(TP53):c.407A>C (p.Gln136Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+582041,NM_000546.6(TP53):c.304A>T (p.Thr102Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+572378,NM_000546.6(TP53):c.211C>T (p.Pro71Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+577431,NM_000546.6(TP53):c.211C>G (p.Pro71Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+577458,NM_000546.6(TP53):c.1118A>G (p.Lys373Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+582302,NM_000546.6(TP53):c.686G>C (p.Cys229Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+566303,NM_000546.6(TP53):c.375+5G>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+577290,NM_000546.6(TP53):c.40C>G (p.Leu14Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+619733,NM_000546.6(TP53):c.1147C>T (p.Leu383Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+619925,NM_000546.6(TP53):c.819T>C (p.Arg273=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+619735,NM_000546.6(TP53):c.672+6G>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+629928,NM_000546.6(TP53):c.1061A>G (p.Gln354Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+629930,NM_000546.6(TP53):c.873G>C (p.Lys291Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+628970,NM_000546.6(TP53):c.868C>G (p.Arg290Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+627819,NM_000546.6(TP53):c.625A>G (p.Arg209Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+629791,NM_000546.6(TP53):c.317G>T (p.Ser106Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+628478,NM_000546.6(TP53):c.101C>G (p.Pro34Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+630701,NM_000546.6(TP53):c.560-12G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+634757,NM_000546.6(TP53):c.590T>A (p.Val197Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+634775,NM_000546.6(TP53):c.545del (p.Cys182fs),Deletion,Conflicting classifications of pathogenicity,no assertion criteria provided,2,frameshift
+634698,NM_000546.6(TP53):c.393del (p.Asn131fs),Deletion,Conflicting classifications of pathogenicity,no assertion criteria provided,2,frameshift
+634708,NM_000546.6(TP53):c.314G>T (p.Gly105Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+635390,NM_000546.6(TP53):c.672G>T (p.Glu224Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+635392,NM_000546.6(TP53):c.559G>C (p.Gly187Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+639734,NM_000546.6(TP53):c.1152G>A (p.Met384Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+665996,NM_000546.6(TP53):c.1120G>T (p.Gly374Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+657014,NM_000546.6(TP53):c.1104C>A (p.His368Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+657729,NM_000546.6(TP53):c.1045G>C (p.Glu349Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+646925,NM_000546.6(TP53):c.1036G>A (p.Glu346Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+652718,NM_000546.6(TP53):c.986C>T (p.Thr329Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+651517,NM_000546.6(TP53):c.928A>G (p.Asn310Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+666137,NM_000546.6(TP53):c.920C>T (p.Ala307Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+659457,NM_000546.6(TP53):c.761T>G (p.Ile254Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+647334,NM_000546.6(TP53):c.725G>C (p.Cys242Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+651769,NM_000546.6(TP53):c.461G>T (p.Gly154Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+649358,NM_000546.6(TP53):c.346T>G (p.Ser116Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,missense
+641482,NM_000546.6(TP53):c.319T>G (p.Tyr107Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+654187,NM_000546.6(TP53):c.257C>T (p.Ala86Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+659842,NM_000546.6(TP53):c.133C>G (p.Leu45Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+643576,NM_000546.6(TP53):c.118A>G (p.Met40Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+649861,NM_000546.6(TP53):c.98C>T (p.Ser33Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+663876,NM_000546.6(TP53):c.35C>G (p.Pro12Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+664710,NM_000546.6(TP53):c.22C>A (p.Pro8Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+661083,NM_000546.6(TP53):c.993+5T>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+746587,NM_000546.6(TP53):c.783-10T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,splice-site/splice-region
+811715,NM_000546.6(TP53):c.336CTT[1] (p.Phe113del),Microsatellite,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,in-frame deletion
+818502,NM_000546.6(TP53):c.1177G>C (p.Asp393His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+818446,NM_000546.6(TP53):c.1157A>G (p.Lys386Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+822222,NM_000546.6(TP53):c.1130C>T (p.Thr377Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+822031,NM_000546.6(TP53):c.1024_1025delinsTT (p.Arg342Leu),Indel,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+822016,NM_000546.6(TP53):c.1016A>G (p.Glu339Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+823268,NM_000546.6(TP53):c.946C>T (p.Pro316Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+822635,NM_000546.6(TP53):c.865C>T (p.Leu289Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+827201,NM_000546.6(TP53):c.769C>G (p.Leu257Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+826894,NM_000546.6(TP53):c.718A>C (p.Ser240Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+826051,NM_000546.6(TP53):c.590T>G (p.Val197Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+825975,NM_000546.6(TP53):c.579T>A (p.His193Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+824314,NM_000546.6(TP53):c.385G>T (p.Ala129Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+822689,NM_000546.6(TP53):c.303A>G (p.Lys101=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,synonymous
+821636,NM_000546.6(TP53):c.265C>A (p.Pro89Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+820372,NM_000546.6(TP53):c.193A>G (p.Arg65Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+820144,NM_000546.6(TP53):c.183T>A (p.Asp61Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+820098,NM_000546.6(TP53):c.179C>T (p.Pro60Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+819145,NM_000546.6(TP53):c.140C>G (p.Pro47Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+818331,NM_000546.6(TP53):c.107C>T (p.Pro36Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+822501,NM_000546.6(TP53):c.29T>G (p.Val10Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+839498,NM_000546.6(TP53):c.1119G>T (p.Lys373Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+848951,NM_000546.6(TP53):c.1090G>T (p.Ala364Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+854234,NM_000546.6(TP53):c.1048C>G (p.Leu350Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+837688,NM_000546.6(TP53):c.758C>T (p.Thr253Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+840505,NM_000546.6(TP53):c.729G>A (p.Met243Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+850916,NM_000546.6(TP53):c.674T>A (p.Val225Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+840399,NM_000546.6(TP53):c.559G>A (p.Gly187Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+840834,NM_000546.6(TP53):c.529_546del (p.Pro177_Cys182del),Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",7,in-frame deletion
+836761,NM_000546.6(TP53):c.515T>A (p.Val172Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+864520,NM_000546.6(TP53):c.425C>T (p.Pro142Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+864652,NM_000546.6(TP53):c.215C>T (p.Pro72Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+859320,NM_000546.6(TP53):c.184G>A (p.Glu62Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+863522,NM_000546.6(TP53):c.122A>G (p.Asp41Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+835067,NM_000546.6(TP53):c.47A>G (p.Gln16Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+858236,NM_000546.6(TP53):c.7G>A (p.Glu3Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+871293,NM_000546.6(TP53):c.402T>A (p.Phe134Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+889286,NM_000546.6(TP53):c.*1132C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,other
+925213,NM_000546.6(TP53):c.861G>T (p.Glu287Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+919580,NM_000546.6(TP53):c.703A>G (p.Asn235Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+926556,NM_000546.6(TP53):c.684C>G (p.Asp228Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+928237,NM_000546.6(TP53):c.672+6_672+8delinsTTG,Indel,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,splice-site/splice-region
+948225,NM_000546.6(TP53):c.484A>T (p.Ile162Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+949408,NM_000546.6(TP53):c.356C>G (p.Ala119Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+945802,NM_000546.6(TP53):c.311A>T (p.Gln104Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+950660,NM_000546.6(TP53):c.182A>G (p.Asp61Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+947099,NM_000546.6(TP53):c.172C>A (p.Pro58Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+939133,NM_000546.6(TP53):c.985A>G (p.Thr329Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+942021,NM_000546.6(TP53):c.260C>T (p.Pro87Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+935999,NM_000546.6(TP53):c.100C>T (p.Pro34Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+934839,NM_000546.6(TP53):c.920-14_920-3del,Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+959616,NM_000546.6(TP53):c.1016A>T (p.Glu339Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+954848,NM_000546.6(TP53):c.684C>A (p.Asp228Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+964952,NM_000546.6(TP53):c.850A>G (p.Thr284Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+968639,NM_000546.6(TP53):c.738G>T (p.Met246Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+968647,NM_000546.6(TP53):c.28G>T (p.Val10Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+959894,NM_000546.6(TP53):c.560-3T>C,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+975959,NM_000546.6(TP53):c.1129A>C (p.Thr377Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+988615,NM_000546.6(TP53):c.400T>G (p.Phe134Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1001614,NM_000546.6(TP53):c.880G>A (p.Glu294Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1006477,NM_000546.6(TP53):c.874A>G (p.Lys292Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1005876,NM_000546.6(TP53):c.464C>T (p.Thr155Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1026463,NM_000546.6(TP53):c.1179C>G (p.Asp393Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1015453,NM_000546.6(TP53):c.1027G>C (p.Glu343Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1020154,NM_000546.6(TP53):c.1020G>A (p.Met340Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1024359,NM_000546.6(TP53):c.909C>G (p.Ser303Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1021706,NM_000546.6(TP53):c.875A>C (p.Lys292Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1027110,NM_000546.6(TP53):c.434T>G (p.Leu145Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1021579,NM_000546.6(TP53):c.244C>T (p.Pro82Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1013724,NM_000546.6(TP53):c.96+6G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+1046623,NM_000546.6(TP53):c.1064C>G (p.Ala355Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1047514,NM_000546.6(TP53):c.904G>A (p.Gly302Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1036853,NM_000546.6(TP53):c.719G>T (p.Ser240Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1036023,NM_000546.6(TP53):c.623A>T (p.Asp208Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1036209,NM_000546.6(TP53):c.575A>C (p.Gln192Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1035039,NM_000546.6(TP53):c.74+3G>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+1098166,NM_000546.6(TP53):c.560-11_560-8del,Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,splice-site/splice-region
+1083713,NM_000546.6(TP53):c.376-9T>A,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,splice-site/splice-region
+1138543,NM_000546.6(TP53):c.1107G>A (p.Leu369=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,synonymous
+1154532,NM_000546.6(TP53):c.920-9C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+1152940,NM_000546.6(TP53):c.672+8T>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+1171953,NM_000546.6(TP53):c.1076C>G (p.Pro359Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1171287,NM_000546.6(TP53):c.226G>A (p.Ala76Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1318771,NM_000546.6(TP53):c.771G>A (p.Leu257=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,synonymous
+1321428,NM_000546.6(TP53):c.*6_*9dup,Duplication,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+1506044,NM_000546.6(TP53):c.147T>G (p.Asp49Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1439164,NM_000546.6(TP53):c.865C>A (p.Leu289Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1383522,NM_000546.6(TP53):c.781A>G (p.Ser261Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1414106,NM_000546.6(TP53):c.823T>G (p.Cys275Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1468494,NM_000546.6(TP53):c.1063G>T (p.Ala355Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1386154,NM_000546.6(TP53):c.649G>T (p.Val217Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1495821,NM_000546.6(TP53):c.892G>C (p.Glu298Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1481828,NM_000546.6(TP53):c.1080G>T (p.Gly360=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+1388326,NM_000546.6(TP53):c.185A>C (p.Glu62Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1347666,NM_000546.6(TP53):c.182A>T (p.Asp61Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1349719,NM_000546.6(TP53):c.804C>G (p.Asn268Lys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1471049,NM_000546.6(TP53):c.124G>A (p.Asp42Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1503185,NM_000546.6(TP53):c.632C>T (p.Thr211Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+1431729,NM_000546.6(TP53):c.810T>A (p.Phe270Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1505620,NM_000546.6(TP53):c.79C>G (p.Pro27Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1482750,NM_000546.6(TP53):c.1112C>A (p.Ser371Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1401526,NM_000546.6(TP53):c.233C>T (p.Ala78Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1510904,NM_000546.6(TP53):c.1109A>C (p.Lys370Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1350373,NM_000546.6(TP53):c.449C>T (p.Thr150Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1360091,NM_000546.6(TP53):c.774A>C (p.Glu258Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1487358,NM_000546.6(TP53):c.322G>T (p.Gly108Cys),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1350980,NM_000546.6(TP53):c.622G>T (p.Asp208Tyr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1351017,NM_000546.6(TP53):c.440T>A (p.Val147Asp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",6,missense
+1408611,NM_000546.6(TP53):c.485T>A (p.Ile162Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1517870,NM_000546.6(TP53):c.466C>G (p.Arg156Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1692471,NM_000546.6(TP53):c.129G>C (p.Leu43Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1718262,NM_000546.6(TP53):c.229C>G (p.Pro77Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1718564,NM_000546.6(TP53):c.383C>G (p.Pro128Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1735038,NM_000546.6(TP53):c.37C>G (p.Pro13Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1734716,NM_000546.6(TP53):c.376-5T>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+1734755,NM_000546.6(TP53):c.376T>C (p.Tyr126His),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1752332,NM_000546.6(TP53):c.622G>A (p.Asp208Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1759470,NM_000546.6(TP53):c.754C>G (p.Leu252Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1763670,NM_000546.6(TP53):c.850A>C (p.Thr284Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1775891,NM_000546.6(TP53):c.158G>T (p.Trp53Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1778759,NM_000546.6(TP53):c.1056T>G (p.Asp352Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1780538,NM_000546.6(TP53):c.180A>G (p.Pro60=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+1781085,NM_000546.6(TP53):c.1063G>A (p.Ala355Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1792483,NM_000546.6(TP53):c.1101C>T (p.Ser367=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+1792511,NM_000546.6(TP53):c.251C>T (p.Ala84Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",5,missense
+1787901,NM_000546.6(TP53):c.221C>G (p.Ala74Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1793227,NM_000546.6(TP53):c.256G>C (p.Ala86Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+1797938,NM_000546.6(TP53):c.1121G>T (p.Gly374Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1809578,NM_000546.6(TP53):c.919+10C>G,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,splice-site/splice-region
+2185665,NM_000546.6(TP53):c.517G>C (p.Val173Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1909172,NM_000546.6(TP53):c.475G>A (p.Ala159Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+1950710,NM_000546.6(TP53):c.991C>G (p.Gln331Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+1995393,NM_000546.6(TP53):c.987C>T (p.Thr329=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,synonymous
+2033032,NM_000546.6(TP53):c.918A>T (p.Arg306=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+2020649,NM_000546.6(TP53):c.645T>A (p.Ser215Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+2026528,NM_000546.6(TP53):c.41T>A (p.Leu14Gln),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2036477,NM_000546.6(TP53):c.896T>C (p.Leu299Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2125367,NM_000546.6(TP53):c.339C>A (p.Phe113Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2450744,NM_000546.6(TP53):c.215_217delinsGCA (p.Pro72_Val73delinsArgMet),Indel,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,in-frame delins
+2450746,NM_000546.6(TP53):c.627A>C (p.Arg209Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2679229,NM_000546.6(TP53):c.617T>G (p.Leu206Trp),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2694309,NM_000546.6(TP53):c.63C>G (p.Asp21Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2748594,NM_000546.6(TP53):c.716A>T (p.Asn239Ile),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2768025,NM_000546.6(TP53):c.463A>C (p.Thr155Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+2774646,NM_000546.6(TP53):c.1066G>A (p.Gly356Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2774652,NM_000546.6(TP53):c.433C>G (p.Leu145Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+2808296,NM_000546.6(TP53):c.773A>T (p.Glu258Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2809879,NM_000546.6(TP53):c.919G>A (p.Ala307Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+2827498,NM_000546.6(TP53):c.694A>T (p.Ile232Phe),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+2861491,NM_000546.6(TP53):c.259C>G (p.Pro87Ala),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+2969522,NM_000546.6(TP53):c.619G>A (p.Asp207Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3011115,NM_000546.6(TP53):c.1037A>G (p.Glu346Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3071734,NM_000546.6(TP53):c.1023C>A (p.Phe341Leu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3148368,NM_000546.6(TP53):c.747_748delinsTA (p.Arg249_Pro250delinsSerThr),Indel,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,in-frame delins
+3148769,NM_000546.6(TP53):c.757A>C (p.Thr253Pro),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+3232049,NM_000546.6(TP53):c.1171G>A (p.Asp391Asn),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,missense
+3460300,NM_000546.6(TP53):c.130A>G (p.Met44Val),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3634431,NM_000546.6(TP53):c.493C>G (p.Gln165Glu),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3648145,NM_000546.6(TP53):c.1167del (p.Pro390fs),Deletion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,frameshift
+3708635,NM_000546.6(TP53):c.781A>C (p.Ser261Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3728507,NM_000546.6(TP53):c.215_216inv (p.Pro72Arg),Inversion,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3780730,NM_000546.6(TP53):c.1007A>G (p.Glu336Gly),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+3780952,NM_000546.6(TP53):c.*8C>T,single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,other
+4071190,NM_000546.6(TP53):c.315C>T (p.Gly105=),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,synonymous
+4189264,NM_000546.6(TP53):c.523C>A (p.Arg175Ser),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,missense
+4800656,NM_000546.6(TP53):c.436T>C (p.Trp146Arg),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
+4800660,NM_000546.6(TP53):c.262G>A (p.Ala88Thr),single nucleotide variant,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,missense
